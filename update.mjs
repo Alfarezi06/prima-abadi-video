@@ -1,0 +1,5 @@
+import fs from 'node:fs';import vm from 'node:vm';
+const key=process.env.YOUTUBE_API_KEY;if(!key)throw Error('Tambahkan secret YOUTUBE_API_KEY');
+const ctx={window:{}};vm.runInNewContext(fs.readFileSync('config.js','utf8'),ctx);const categories=ctx.window.CATEGORIES;const old=JSON.parse(fs.readFileSync('videos.json'));const next={...old.categories};let failed=0;
+for(const [name,q] of Object.entries(categories)){const u=new URL('https://www.googleapis.com/youtube/v3/search');for(const [k,v] of Object.entries({part:'snippet',type:'video',order:'date',maxResults:'30',regionCode:'ID',relevanceLanguage:'id',q,key}))u.searchParams.set(k,v);const r=await fetch(u);const d=await r.json();if(!r.ok){console.error(name,d.error?.message);failed++;continue}next[name]=d.items.map(x=>({id:x.id.videoId,title:x.snippet.title,channel:x.snippet.channelTitle,date:x.snippet.publishedAt}));}
+if(failed)throw Error(`${failed} kategori gagal; data lama dipertahankan.`);fs.writeFileSync('videos.json',JSON.stringify({updated:new Date().toISOString(),categories:next},null,2)+'\n');
