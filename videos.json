@@ -1,18 +1,48 @@
 {
-  "updated": "2027-01-01T17:12:37.246Z",
+  "updated": "2027-01-02T07:36:51.417Z",
   "categories": {
     "Wayang Kulit": [
+      {
+        "id": "1NvxQO6vt9o",
+        "title": "LIVE DUET KI DALANG ULINNUHA DAN KI PANGGUNG BAYU AJI DI KARANGSEMBUNG NUSAWUNGU",
+        "channel": "Ulinnuha Official",
+        "date": "2027-01-02T04:08:05Z"
+      },
       {
         "id": "Fw1dBXs9fWs",
         "title": "LIVE REC WAYANG KULIT KI EKO SUWARYO TERBARU | PAGELARAN WAYANG KULIT FULL LAKON | GENDING JAWA",
         "channel": "Media Seni Budaya ",
-        "date": "2027-01-01T14:28:49Z"
+        "date": "2027-01-01T22:07:00Z"
       },
       {
         "id": "dKFohOIeoRk",
         "title": "🔴LIVE Wayang Kulit Ki Yusuf Anshor BT Cak Yudho, Andik TB &amp; Abah Kirun Lakon Amarta Binangun Jakarta",
         "channel": "Jowo Pride",
-        "date": "2027-01-01T14:06:15Z"
+        "date": "2027-01-01T21:45:26Z"
+      },
+      {
+        "id": "GwCyccaymqI",
+        "title": "LIVE PAGELARAN WAYANG KULIT, JUMAT, 01 JANUARI 2027 KI CAHYO KUNTADI, NIKEN SALINDRY#jelassayang",
+        "channel": "Jelas SaYang",
+        "date": "2027-01-01T21:37:33Z"
+      },
+      {
+        "id": "6ketGiy-DBQ",
+        "title": "🔴LIVE WAYANG KULIT - KI AHMAD ZUHDI - LAKON WAHYU KATENTREMAN - BINTANG TAMU MBAH WALUYO &amp; SUHIN",
+        "channel": "JAGOAN NEON TV ",
+        "date": "2027-01-01T20:53:55Z"
+      },
+      {
+        "id": "LtQntvHWT0s",
+        "title": "WAYANG KULIT BANYUMASAN LIVE PERFORM SPESIAL DALANG KI EKO SUWARYO TERBARU MALAM INI",
+        "channel": "SastraKelir",
+        "date": "2027-01-01T20:21:07Z"
+      },
+      {
+        "id": "q0qfaxCewn0",
+        "title": "🎭 Ki Hadi Sugito | Goro-Goro | Lakon Wisanggeni Pandita | Wayang Kulit Klasik Gagrag Yogyakarta",
+        "channel": "Wayang Kulit Klasik Gagrag Yogyakarta",
+        "date": "2027-01-01T17:30:01Z"
       },
       {
         "id": "w6nSla1RYA4",
@@ -81,10 +111,22 @@
         "date": "2026-12-31T20:12:38Z"
       },
       {
+        "id": "9FkMvLkJKRc",
+        "title": "EDISI TAHUN BARU.. CAK PERCIL CS // MBAK DENI SINDEN KEBLOCOK OLEH  PERCIL.",
+        "channel": "mitra vision ngunut",
+        "date": "2026-12-31T18:41:49Z"
+      },
+      {
         "id": "EC7bIB5SuIc",
         "title": "🔴Live Pagelaran Wayang Golek PGH3 H. Dadan Sunandar S - Di Lapang Lanud Sulaeman Bandung",
         "channel": "PGH3 CHANNEL",
         "date": "2026-12-31T18:32:12Z"
+      },
+      {
+        "id": "pSzM-AwJICE",
+        "title": "Live striming terbaru sepecial tahun baru bersama suwara suluk ki dalang yusuf anshor.k",
+        "channel": "PUTRA SEPUH CHANNEL JAWA",
+        "date": "2026-12-31T14:19:44Z"
       },
       {
         "id": "ZSRCU_xo1D4",
@@ -99,10 +141,34 @@
         "date": "2026-12-31T13:00:37Z"
       },
       {
+        "id": "Niq2uUMUj70",
+        "title": "Debat Kocak &quot;Tangi Turu vs Turu Tangi&quot; Abah Kirun &amp; Gareng - Limbukan Gayeng Joglo Tumiyono BAYU AJI",
+        "channel": "ABICOM Indonesia",
+        "date": "2026-12-31T12:00:29Z"
+      },
+      {
         "id": "8UHPpB1Tn2o",
         "title": "Dalang&#39;e Nganti Darah Tinggi Musuh Kimora..!!",
         "channel": "CAHYANING SINDEN",
         "date": "2026-12-31T11:30:29Z"
+      },
+      {
+        "id": "PYKPaSBasc0",
+        "title": "Abah Kirun, Cak Percil, Jo Klitik &amp; Cak Slentem | Wayang Kulit Lucu Terbaru 2026",
+        "channel": "BULAKREJO CHANNEL",
+        "date": "2026-12-31T11:10:08Z"
+      },
+      {
+        "id": "0AC59rsuJ9k",
+        "title": "TERBARU NIKEN SALINDRY DAN DEN AKBAR TAMPIL BARENG MERIAHKAN MALAM TAHUN BARU - AKNI ",
+        "channel": "WONG JOWO",
+        "date": "2026-12-31T11:00:38Z"
+      },
+      {
+        "id": "hiAkhaHT7bk",
+        "title": "APRI MIMIN TERBARU SPESIAL MALAM TAHUN BARU 2027 HAPPY NEW YEAR",
+        "channel": "SINDEN REBORN",
+        "date": "2026-12-31T11:00:22Z"
       },
       {
         "id": "0tAwrMI187Q",
@@ -115,80 +181,116 @@
         "title": "BAGONG NGELELENG 🤣 ADEGAN LUCU WAYANG KULIT",
         "channel": "java nesia",
         "date": "2026-12-31T10:52:11Z"
-      },
-      {
-        "id": "CrZ47t7A3n4",
-        "title": "Kelucuan Bagong Ngeleleng Bersama Semar | Dalang Seno",
-        "channel": "java nesia",
-        "date": "2026-12-31T10:48:47Z"
-      },
-      {
-        "id": "4NUYH0Ebt2E",
-        "title": "SEMAR BOYONG – BAGONG NGELELENG | WAYANG KULIT JAWA",
-        "channel": "java nesia",
-        "date": "2026-12-31T10:46:28Z"
-      },
-      {
-        "id": "7h2ZpL_F8n0",
-        "title": "BAGONG NGELELENG 😂 SEMAR BOYONG | DALANG SENO | WAYANG KULIT LUCU",
-        "channel": "java nesia",
-        "date": "2026-12-31T10:40:52Z"
-      },
-      {
-        "id": "8yC-rlPaY2w",
-        "title": "Wayang Cenk Blonk Seri 147. Sangut Jepit Nak Sugih",
-        "channel": "Cenk Blonk",
-        "date": "2026-12-31T04:00:08Z"
-      },
-      {
-        "id": "iN6QC4PmoTI",
-        "title": "LIVE REC WAYANG KULIT KI EKO SUWARYO TERBARU | PAGELARAN WAYANG KULIT FULL LAKON | GENDING JAWA",
-        "channel": "Media Seni Budaya ",
-        "date": "2026-12-30T22:17:32Z"
-      },
-      {
-        "id": "qial8kaxVrA",
-        "title": "LIVE PAGELARAN WAYANG KULIT, AKHIR TAHUN 2026, KI MPP BAYU AJI,GARENG SEMARANG,EKA UGET2#jelasgoyang",
-        "channel": "Jelas GoYang",
-        "date": "2026-12-30T21:28:31Z"
-      },
-      {
-        "id": "7TKvs1mBbCk",
-        "title": "🔴[LIVE] KI WISNU HADI SUGITO ~ LAKON : SEMAR MANTU ~ Dsn Kasokan, Ds. Jogoboyo, Purwodadi, Purworejo",
-        "channel": "Jogja Live Streaming Official",
-        "date": "2026-12-30T21:19:58Z"
-      },
-      {
-        "id": "JQkTwhzm8SY",
-        "title": "🔴📡Live  ❃ PAGELARAN WAYANG KULIT ❃ GATUTKACA RAJAH ❃ KI SUGIYANTO ❃ HUT WIRA REMAJA BATU KIDUL",
-        "channel": "ABICOM Indonesia",
-        "date": "2026-12-30T21:18:53Z"
-      },
-      {
-        "id": "__NMSdlH_xw",
-        "title": "WAYANG KULIT BANYUMASAN LIVE PERFORM SPESIAL DALANG KI EKO SUWARYO TERBARU MALAM INI",
-        "channel": "SastraKelir",
-        "date": "2026-12-30T21:03:16Z"
-      },
-      {
-        "id": "T-PSVoOutro",
-        "title": "🔴LIVE PAGELARAN WAYANG KULIT DALANG KI MINTO DARSONO DENGAN BINTANG TAMU KIMORA",
-        "channel": "ALEXA PROJECT",
-        "date": "2026-12-30T20:50:42Z"
-      },
-      {
-        "id": "55043gDTdpI",
-        "title": "🔴LIVE Wayang Kulit Ki Cahyo Kuntadi BT Elisha Orcarus Lakon Gatotkaca Kalanjaya | Ponorogo",
-        "channel": "Jowo Pride",
-        "date": "2026-12-30T20:35:05Z"
       }
     ],
     "Drum Band": [
       {
-        "id": "MD1-knTbPDs",
-        "title": "ADA YANG TAU NGGAK NI MEREKA BIKIN FORMASI APA #drumband #marchingband #parade",
+        "id": "J22xC0HrnUo",
+        "title": "#fyp #militaryband #drumband #marchingband #drumcorps",
+        "channel": "Putri Titiek Cinta",
+        "date": "2027-01-02T07:29:15Z"
+      },
+      {
+        "id": "zkHAxMMpHDQ",
+        "title": "PESONA MAYORET CANTIK SMK 4 PURWOREJO‼️ #shorts #mayoret #drumband #marchingband",
+        "channel": "Kirab Budaya Nusantara",
+        "date": "2027-01-02T07:00:11Z"
+      },
+      {
+        "id": "B81t75jlWXg",
+        "title": "ATRAKSI MAYORET CANTIK PUTAR STIK DI ATAS DRUMBAND‼️ #shorts #mayoret #drumband #marchingband",
+        "channel": "Kirab Budaya Nusantara",
+        "date": "2027-01-02T06:00:19Z"
+      },
+      {
+        "id": "zQA580Uwtik",
+        "title": "ATRAKSI MAYORET CANTIK‼️ #shorts #mayoret #drumband #marchingband",
+        "channel": "Kirab Budaya Nusantara",
+        "date": "2027-01-02T05:00:17Z"
+      },
+      {
+        "id": "v9gL-awaYmU",
+        "title": "Gitapati Cantik Pekalongan #shorts #drumband #marchingband #parade",
+        "channel": "Mazkep Doank",
+        "date": "2027-01-02T04:51:02Z"
+      },
+      {
+        "id": "W_f9m0Dw0Sc",
+        "title": "semoga 2027 lebih baik #drumband #marchingband #colorguard #shorts #fyp",
+        "channel": "good friend",
+        "date": "2027-01-02T04:22:45Z"
+      },
+      {
+        "id": "JXjUS_sjiIs",
+        "title": "MAYORET CANTIK PUTAR STIK‼️ #shorts #mayoret #drumband #marchingband",
+        "channel": "Kirab Budaya Nusantara",
+        "date": "2027-01-02T04:00:31Z"
+      },
+      {
+        "id": "0UhjKBsZBwY",
+        "title": "Keseruan Dikala Istirahat Saat Job SHGN 😍🥁 Seru Banget! #marchingband #drumband #mayoretcantik #fyp",
+        "channel": "DRUMBAND SHGN REAL💃",
+        "date": "2027-01-02T04:00:08Z"
+      },
+      {
+        "id": "MxcoFC4lGFc",
+        "title": "KEGANTENGAN MAS THEMPLAW 😁 #drumband #marchingband #bassdrum",
         "channel": "gita wiradesa",
-        "date": "2027-01-01T15:30:22Z"
+        "date": "2027-01-02T04:00:12Z"
+      },
+      {
+        "id": "p_ag6dc-GPg",
+        "title": "HAMPIR JATUH 😱 #drumband #marchingband #mayoret #tragedi",
+        "channel": "Aprich Visuals",
+        "date": "2027-01-02T03:17:21Z"
+      },
+      {
+        "id": "tJPDQmxk-8Y",
+        "title": "ATRAKSI MAYORET CANTIK LEMPAR TONGKAT‼️ #shorts #mayoret #drumband #marchingband",
+        "channel": "Kirab Budaya Nusantara",
+        "date": "2027-01-02T03:00:11Z"
+      },
+      {
+        "id": "orAvIbr7SQE",
+        "title": "PESONA DRUMBAND SMK 4 PURWOREJO‼️ #shorts #mayoret #drumband #marchingband",
+        "channel": "Kirab Budaya Nusantara",
+        "date": "2027-01-02T01:00:31Z"
+      },
+      {
+        "id": "wxM4zP6eUSM",
+        "title": "ATRAKSI KEREN DI BAWAH GUYURAN HUJAN #drumband #marchingband #display",
+        "channel": "Aprich Visuals",
+        "date": "2027-01-02T00:41:43Z"
+      },
+      {
+        "id": "Dbhxlne-mpk",
+        "title": "PESONA DRUMBAND SMK 4 PURWOREJO‼️ #shorts #mayoret #drumband #marchingband",
+        "channel": "Kirab Budaya Nusantara",
+        "date": "2027-01-02T00:00:31Z"
+      },
+      {
+        "id": "AkWyfuaDVeM",
+        "title": "Mayoret Cilik Cantik #shorts #drumband #marchingband #mayoretcantik",
+        "channel": "Mazkep Doank",
+        "date": "2027-01-01T23:03:38Z"
+      },
+      {
+        "id": "pNhkXJGhZf8",
+        "title": "PERMADA Drum Band Child Majorette",
+        "channel": "Jejak Festival",
+        "date": "2027-01-01T22:30:35Z"
+      },
+      {
+        "id": "HJjZg63RZQY",
+        "title": "Candu Lagu nya versi Atraksi Pakai Ular😱🐍 Neng Ida Gak Ada Takutnya🔥#drumband #atraksi #dance #shgn",
+        "channel": "DRUMBAND SHGN REAL💃",
+        "date": "2027-01-01T22:25:22Z"
+      },
+      {
+        "id": "p1qrNuUoFzY",
+        "title": "Band 🫶 #imback #band #2026band #67band #marchingband #recap #bandrecap #bandtrend #bandontop",
+        "channel": "Hannah Banana",
+        "date": "2027-01-01T20:18:09Z"
       },
       {
         "id": "xT_WAa1HUnU",
@@ -227,118 +329,10 @@
         "date": "2027-01-01T11:15:32Z"
       },
       {
-        "id": "ys34VAzvTbI",
-        "title": "GOKIL ASLI, GIGIT BAS SAMBIL MAIN QUARTOM #drumband #marchingband #quarto",
-        "channel": "Aprich Visuals",
-        "date": "2027-01-01T11:15:08Z"
-      },
-      {
-        "id": "fXVFybOdo1A",
-        "title": "Lempar Bendera Colour Guard Drumband Marching Band",
-        "channel": "Rere Deep",
-        "date": "2027-01-01T11:00:01Z"
-      },
-      {
-        "id": "UKCljZsPBow",
-        "title": "Pesona mayoret cantik JMP Drumband",
-        "channel": "Mas Yasta",
-        "date": "2027-01-01T09:52:25Z"
-      },
-      {
-        "id": "0uzRsa1DRcQ",
-        "title": "Mayoret Cantik Kuning Emas #shorts #drumband #marchingband #mayoretcantik",
-        "channel": "Mazkep Doank",
-        "date": "2027-01-01T09:17:10Z"
-      },
-      {
-        "id": "1KcNxzPrOwg",
-        "title": "40 menit yang berkesan 💜💚 #fyp #militaryband #drumband #marchingband #drumcorps",
-        "channel": "Putri Titiek Cinta",
-        "date": "2027-01-01T09:00:52Z"
-      },
-      {
-        "id": "x6p3FUMkSIs",
-        "title": "PAPACIK MOLAI KUMAT WKWKW #drumband #marchingband #kocakvideo",
-        "channel": "gita wiradesa",
-        "date": "2027-01-01T08:00:03Z"
-      },
-      {
-        "id": "VMPiRu69pv0",
-        "title": "TOTALITAS MAYORET CANTIK SMK 4 PURWOREJO‼️ #shorts #viral #mayoret #drumband #marchingband",
-        "channel": "Kirab Budaya Nusantara",
-        "date": "2027-01-01T06:00:23Z"
-      },
-      {
-        "id": "Em5JUavYPWw",
-        "title": "FORMASI TRIO GACOR GITA WIRADESA #drumband #marchingband #display",
-        "channel": "gita wiradesa",
-        "date": "2027-01-01T06:01:10Z"
-      },
-      {
-        "id": "MR8IVoD74oI",
-        "title": "WOW..PESONA MAYORET CANTI DRUMBAND GITA WIRADESA #drumband #marchingband #mayoretcantik",
-        "channel": "Aprich Visuals",
-        "date": "2027-01-01T06:00:06Z"
-      },
-      {
-        "id": "uoPH-k0sqOI",
-        "title": "MAYORET CANTIK LINCAH PUTAR TONGKAT‼️ #shorts #viral #mayoret #drumband #marchingband",
-        "channel": "Kirab Budaya Nusantara",
-        "date": "2027-01-01T05:30:25Z"
-      },
-      {
-        "id": "T4_2RSn00zc",
-        "title": "ATRAKSI MAYORET CANTIK SMK 4 PURWOREJO‼️ #shorts #mayoret #drumband #marchingband #kudajingkrak",
-        "channel": "Kirab Budaya Nusantara",
-        "date": "2027-01-01T05:00:24Z"
-      },
-      {
-        "id": "bPZVsVvUcEg",
-        "title": "Keren !! Mayoret Cilik Kayang Sampai Bawah #shorts #drumband #marchingband #mayoretcilik",
-        "channel": "Mazkep Doank",
-        "date": "2027-01-01T04:51:06Z"
-      },
-      {
-        "id": "Zk7_llYPPMk",
-        "title": "DUET ASIK PEMAIN QUARTOM CHONDRO #drumband #quarto #marchingband",
-        "channel": "Aprich Visuals",
-        "date": "2027-01-01T04:05:34Z"
-      },
-      {
-        "id": "Yy9dAmcOuyE",
-        "title": "LATIHAN PAGI SAMBUT JANUARI #drumband #latihan #marchingband",
-        "channel": "gita wiradesa",
-        "date": "2027-01-01T02:00:05Z"
-      },
-      {
-        "id": "GKVNyEeN79w",
-        "title": "AKSI GEMES PARADE DRUMBAND CILIK 🤣 #drumband #drumbandanak #parade #marchingband",
-        "channel": "Aprich Visuals",
-        "date": "2027-01-01T02:00:13Z"
-      },
-      {
-        "id": "lg951kphuW4",
-        "title": "GILAA.. AKSI GIGIT BASS DI TUMPUKAN BASS #drumband #marchingband #atraksi",
-        "channel": "Aprich Visuals",
-        "date": "2026-12-31T23:46:24Z"
-      },
-      {
-        "id": "BwH_z9J7zsg",
-        "title": "Mayoret Cantik Bak Boneka #shorts #drumband #marchingband #mayoretcantik",
-        "channel": "Mazkep Doank",
-        "date": "2026-12-31T23:03:00Z"
-      },
-      {
         "id": "eSNhEqUXdRk",
         "title": "Konser Drum Band Pianika - Layang Layang - SDN Jombang 3 #konserdrumband #waterlandmojokerto",
         "channel": "Drum Marching Team",
         "date": "2026-12-25T01:00:14Z"
-      },
-      {
-        "id": "cOgEpsQkKLU",
-        "title": "SMP N 31 Purworejo - Kejurkab 5 Drumband dan Marchingband Piala Bupati Purworejo Tahun 2026",
-        "channel": "Eko Sigit Purwanto",
-        "date": "2026-11-22T23:00:28Z"
       },
       {
         "id": "k_S_wZ1TA1U",
@@ -363,14 +357,140 @@
         "title": "Live Kejuaraan Drumband dan Marching Band 3",
         "channel": "diva nusantara",
         "date": "2026-10-29T23:22:23Z"
+      },
+      {
+        "id": "e1geLHodJ8w",
+        "title": "PARADE LOMBA DRUM BAND &amp; MARCHING BAND PIALA BUPATI CILACAP 2026",
+        "channel": "KARNAVAL 24 JAM",
+        "date": "2026-10-17T00:00:22Z"
       }
     ],
     "Musik Indonesia": [
+      {
+        "id": "U3j39KKpvLM",
+        "title": "LAGU SANTAI VIRAL TIKTOK 2026 🔥 FULL ALBUM INDONESIA TERBARU PALING ENAK DIDENGAR &amp; MENYENTUH HATI.",
+        "channel": "sincehku",
+        "date": "2027-01-02T07:00:17Z"
+      },
+      {
+        "id": "a8t8a2XGBgA",
+        "title": "🤍🎧 — Lagu Dangdut Indonesia Terbaru 2026 | Lagu Trending Indonesia 2026 🍃",
+        "channel": "Afterglow Rock Radio",
+        "date": "2027-01-02T07:00:18Z"
+      },
+      {
+        "id": "DWZmhnHPL_4",
+        "title": "Lagu Santai Viral TikTok 2026 🔥 Lagu Pop Indonesia Terbaru 2026 Paling Hits &amp; Enak Didengar #shorts",
+        "channel": "APON ASMR",
+        "date": "2027-01-02T05:00:11Z"
+      },
+      {
+        "id": "ro18W9hCJ6I",
+        "title": "Lagu  Viral Tiktok 2026 | Lagu Pop Indonesia Terbaru - Top Hits Indonesia 2026 TERBAIK DIMASA NYA",
+        "channel": "Reggae Island",
+        "date": "2027-01-02T05:00:20Z"
+      },
+      {
+        "id": "M6TSuCH2S2A",
+        "title": "AYAM BERKOKOK 🐓 | Lagu Anak Indonesia Terbaru dan Populer | Lagu Anak Ceria – AlfaKids Channel",
+        "channel": "Alfa Kids Channel",
+        "date": "2027-01-02T02:00:12Z"
+      },
+      {
+        "id": "jevsEJBLBLU",
+        "title": "MUSIK SANTAI VIRAL 2027 🎧 Lagu Pop Indonesia Terbaru dan Terpopuler",
+        "channel": "Akustik Cantik",
+        "date": "2027-01-02T02:00:04Z"
+      },
+      {
+        "id": "DPOBTVcRVEQ",
+        "title": "TAHUN BARU PENUH CINTA - Sleam Triadmodjo | Lagu Spesial Akhir Tahun 2026 (Official Short Video) 05",
+        "channel": "Dua Mata Studios",
+        "date": "2027-01-02T00:13:33Z"
+      },
+      {
+        "id": "4umbMqxAYjE",
+        "title": "Lihat Langit Di Luar 🌈 | Hoala &amp; Koala | Lagu Anak Indonesia Terbaru",
+        "channel": "Hoala & Koala - Lagu Anak-anak Indonesia",
+        "date": "2027-01-02T00:00:09Z"
+      },
+      {
+        "id": "0RhT2fX4Hpc",
+        "title": "Lagu Santai Viral TikTok 2027 🔥 Lagu Pop Indonesia Terbaru 2027 Paling Hits &amp; Enak Didengar Vol 64",
+        "channel": "Senja Suara",
+        "date": "2027-01-02T00:00:35Z"
+      },
+      {
+        "id": "Vbpg2V8y85U",
+        "title": "Ayo Mandiri! 🥰 | Lagu Anak Indonesia Terbaru | Belajar Mandiri Sejak Dini – Aisyah Kids",
+        "channel": "Aisyah",
+        "date": "2027-01-01T23:30:39Z"
+      },
+      {
+        "id": "z1XUrwwAMVE",
+        "title": "KICAU MANIA 🐦 | Lagu Anak Indonesia Terbaru 2026 🎵 | Musik Ceria &amp; Animasi Anak",
+        "channel": "Sela Kids",
+        "date": "2027-01-01T23:06:29Z"
+      },
+      {
+        "id": "Og4kkj6s8d0",
+        "title": "POK AME AME CILUKBA 🌈 Lagu Anak Indonesia Terbaru",
+        "channel": "AZ3",
+        "date": "2027-01-01T23:00:04Z"
+      },
+      {
+        "id": "XXetOkpL6uI",
+        "title": "Lagu Santai Viral TikTok 2027 🔥 Lagu Pop Indonesia Terbaru 2027 🎧 Top Hits Indonesia 2027 Mix",
+        "channel": "Alesha Music",
+        "date": "2027-01-01T23:00:20Z"
+      },
+      {
+        "id": "efR_uNfoby4",
+        "title": "OM ADELLA TERBARU 2027🔥 -  SALAH APA - MUTIARA - SATU RASA CINTA - Dangdut Koplo Full Album",
+        "channel": "GETARAN MUSICMU",
+        "date": "2027-01-01T22:30:03Z"
+      },
+      {
+        "id": "3BTwYeVZDo4",
+        "title": "AYAM BERKOKOK 🐓 | Lagu Anak Indonesia Terbaru dan Populer | Lagu Anak Ceria – AlfaKids Channel",
+        "channel": "Alfa Kids Channel",
+        "date": "2027-01-01T22:00:39Z"
+      },
+      {
+        "id": "dL2v9WG7UlU",
+        "title": "Top Hits Spotify Indonesia 2027 | Top Spotify Indonesia 2027 | Lagu Hits Spotify 2027 | Lagu Terbaru",
+        "channel": "DJ MINANG NATION",
+        "date": "2027-01-01T22:00:18Z"
+      },
+      {
+        "id": "IFkCJckskQk",
+        "title": "Silvy Kumalasari Full Album Terbaru - Kartika Chandra - Ndoro Ayu - Dahlia #trending #terbaru",
+        "channel": "Raungan Musik",
+        "date": "2027-01-01T22:00:23Z"
+      },
+      {
+        "id": "GLbbaocdZU0",
+        "title": "INI CERITAKU I KUSUMA BIRU OFFICIAL I Lagu baru l lagu Indonesia",
+        "channel": "KUSUMA'BIRU OFFICIAL ",
+        "date": "2027-01-01T21:14:36Z"
+      },
+      {
+        "id": "m_Zx0FXTUYM",
+        "title": "Cicak Cicak Di Dinding | Lagu Anak Anak | Lagu Anak Indonesia Terbaru",
+        "channel": "Owi Kids Tv",
+        "date": "2027-01-01T21:00:35Z"
+      },
       {
         "id": "nWt7VJA2YhE",
         "title": "Top Hits Spotify Indonesia Sepanjang Tahun 2026 | Top Spotify Indonesia Awal Tahun 2027",
         "channel": "Lipz Playlist",
         "date": "2027-01-01T17:00:29Z"
+      },
+      {
+        "id": "_OSTNG7pmQQ",
+        "title": "Lagu Pop Indonesia Terbaru 2026 &amp; Lagu Santai Viral TikTok 2026 | Cover Akustik Enak Didengar",
+        "channel": "Velvet Vinyl Records",
+        "date": "2027-01-01T16:30:39Z"
       },
       {
         "id": "dC0sWV5XCzw",
@@ -385,130 +505,16 @@
         "date": "2027-01-01T14:53:10Z"
       },
       {
-        "id": "EiesJNPzw1Y",
-        "title": "YANG TERLUPAKAN - Iwan Fals | Cover Terbaru | Velonica Musik",
-        "channel": "Velonica Musik",
-        "date": "2027-01-01T14:53:02Z"
+        "id": "kvcwkai_npI",
+        "title": "DJ SLOW FULL ALBUM 2026 Lagu Pop Indonesia",
+        "channel": "ugit fvnky",
+        "date": "2027-01-01T13:25:09Z"
       },
       {
-        "id": "afqpqTwi_Zo",
-        "title": "🔥 SUDAH KENAL RUANG LAGU 77? 🤣 DJ SUNDA TERBARU &amp; BANYOLAN URANG SUNDA!",
-        "channel": "ruang lagu77",
-        "date": "2027-01-01T13:15:52Z"
-      },
-      {
-        "id": "2ITCN6PjX58",
-        "title": "Lagu  Viral Spotify 2026 | Lagu Pop Indonesia Terbaru - Top Hits Indonesia 2026 TERBAIK 2027",
-        "channel": "Reggae Island",
-        "date": "2027-01-01T13:00:29Z"
-      },
-      {
-        "id": "YuIncBeQb90",
-        "title": "LAGU ROMANTIS VIRAL TERBARU | &quot;AKHIRNYA KU TEMUKAN BAHAGIA&quot; (LIRIK VIDEO 2027)",
-        "channel": "Nuansa Records",
-        "date": "2027-01-01T12:15:10Z"
-      },
-      {
-        "id": "jO23Z4SC19Y",
-        "title": "Ega Purnama – Korban Perasaan | Lagu Galau Terbaru Bikin Hati Terluka 💔 #Shorts",
-        "channel": "Aldo Jenggo87",
-        "date": "2027-01-01T12:00:14Z"
-      },
-      {
-        "id": "tgWOyUwBWRA",
-        "title": "Spontan BCL &amp; Ello Memberikan Tepuk Tangan Yang Hangat / Botak Bukan Sembarang Botak",
-        "channel": "DS BINAKARYA",
-        "date": "2027-01-01T12:00:00Z"
-      },
-      {
-        "id": "mVNUyg54uX0",
-        "title": "Lagu Santai Viral Tiktok 2026 _ Lagu Pop Indonesia Terbaru 2026 - Top Hits Indonesia 2026",
-        "channel": "Musik Lawas 🎶",
-        "date": "2027-01-01T11:31:26Z"
-      },
-      {
-        "id": "f2E_OYMkQ6o",
-        "title": "Apa Yang kau cari - Roma Irama  | Lagu Pop Indonesia Terbaru | Official Audio | IndoTune Playlist",
-        "channel": "IndoTune Playlist",
-        "date": "2027-01-01T10:59:40Z"
-      },
-      {
-        "id": "qMMXYdMmlMM",
-        "title": "Cuci Tangan - Karaoke Lagu Anak Indonesia Terbaru 2026 | Lagu Edukasi Anak - Dang Ding Dung #shorts",
-        "channel": "Dang Ding Dung Lagu Anak",
-        "date": "2027-01-01T11:00:13Z"
-      },
-      {
-        "id": "4wgcUJiF-vE",
-        "title": "AKU RELA (COVER) | Pop Romantis Bikin Baper ❤️ | Cover Lagu Terbaru #musikindonesia #pop",
-        "channel": "Indahnya Suara Langit",
-        "date": "2027-01-01T10:59:40Z"
-      },
-      {
-        "id": "yFL7SeIYuiA",
-        "title": "KUMPULAN MUSIK HITS 2026 | Spotify Indonesia Lagu Terbaru",
-        "channel": "Senja Spotify",
-        "date": "2027-01-01T10:00:03Z"
-      },
-      {
-        "id": "0oTimV0tdLw",
-        "title": "DANGDUT KOPLO TERBARU 🔥 Teman Ngopi &amp; Teman Santai | Lagu Koplo Enak Didengar",
-        "channel": "Koplo Asmara",
-        "date": "2027-01-01T09:00:23Z"
-      },
-      {
-        "id": "l_FuIudvCko",
-        "title": "Lagu Santai Viral Tiktok 2026 | Lagu Pop Indonesia Terbaru 2026 - Top Hits Indonesia 2026",
-        "channel": "deep dj",
-        "date": "2027-01-01T07:59:25Z"
-      },
-      {
-        "id": "ezpxwxL4_bA",
-        "title": "FAISAL ASAHAN -- MENGAPA KAU BANDINGKAN || Official Musik Video ) POP INDONESIA",
-        "channel": "Aluna Music Indonesia",
-        "date": "2027-01-01T07:00:07Z"
-      },
-      {
-        "id": "_SknN7Tckmc",
-        "title": "NIKMATI LAGU TERBARU MUSIK SINETRON SCTV GITAR DAN PIANO KEYTAR anak pemain musik",
-        "channel": "COVER ROCK GUITAR & DRUMPAD ",
-        "date": "2027-01-01T06:50:47Z"
-      },
-      {
-        "id": "c9cj_RZ-QSk",
-        "title": "AKU JATUH CINTA PADAMU ❤️ | Lagu Cinta Romantis Indonesia 2027 | Lagu Viral Terbaru",
-        "channel": "jessepinkmansongs",
-        "date": "2027-01-01T06:12:39Z"
-      },
-      {
-        "id": "EuoB3CTfw78",
-        "title": "SETELAH KU TAHU KAU BAGI CINTAKU - 1 ATAU 2 - TABAH - PULUNG - ASMARA - LAILA AYU TERBARU 2027",
-        "channel": "Aneka Safari Records",
-        "date": "2027-01-01T06:00:23Z"
-      },
-      {
-        "id": "K6JFJVdd574",
-        "title": "Mendadak Dangdut!! Opa Opa Korea Memikat hati Dewi Persik #dangdut #laguviral2026 #musikindonesia",
-        "channel": "Teh Yuli Bohay ",
-        "date": "2027-01-01T05:30:34Z"
-      },
-      {
-        "id": "WGb0SMtdZZY",
-        "title": "IKI DANO - NONA KAKA SAYANG 🎧 VIRAL TERBARU 2026 | LAGU TIMUR PALING ASYIK BUAT JOGET 🔥#shorts",
-        "channel": "Amri NF Music Channel",
-        "date": "2027-01-01T05:04:53Z"
-      },
-      {
-        "id": "036it2iSszM",
-        "title": "Lagu Santai Viral TikTok 2026 🔥 Lagu Pop Indonesia Terbaru 2026 Paling Hits &amp; Enak Didengar #shorts",
-        "channel": "APON ASMR",
-        "date": "2027-01-01T05:00:26Z"
-      },
-      {
-        "id": "wlDAXCa8y2Q",
-        "title": "Lagu  Viral Tiktok 2026 | Lagu Pop Indonesia Terbaru - Top Hits Indonesia 2026",
-        "channel": "Reggae Island",
-        "date": "2027-01-01T05:00:18Z"
+        "id": "55vSFbJHSMo",
+        "title": "Lagu Santai Viral TikTok 2026 🔥Lagu Pop Indonesia Terbaru 2026Paling Hits &amp; Enak Didengar Vol.1",
+        "channel": "Muhib Mubarok",
+        "date": "2027-01-01T00:00:31Z"
       },
       {
         "id": "_cZ4VtBHiBw",
@@ -517,42 +523,156 @@
         "date": "2026-12-31T23:00:16Z"
       },
       {
+        "id": "maYHkga-sxk",
+        "title": "Lagu Santai Viral TikTok 2027 🔥 Top Hits Indonesia 2027 — Lagu Pop Terbaru &amp; Terpopuler #viral",
+        "channel": "Aurelia Music",
+        "date": "2026-12-31T23:00:14Z"
+      },
+      {
+        "id": "dPqPVopNTwQ",
+        "title": "TOP HITS SPOTIFY 2027 🎵 Kumpulan Lagu Indonesia Terpopuler &amp; Viral Enak Didengar",
+        "channel": "YANGYANG AIRBRUSH",
+        "date": "2026-12-31T05:22:30Z"
+      },
+      {
         "id": "CGGRlxzYroM",
         "title": "Top Hits Spotify Indonesia 2026 | Top Spotify Indonesia 2026 | Lagu Hits Spotify 2026 | Lagu Terbaru",
         "channel": "Adara Fvnky",
         "date": "2026-12-31T03:00:14Z"
       },
       {
-        "id": "xuBy4dpdfSg",
-        "title": "Akustik Cover Lagu Santai Viral Spotify Terbaru 2026 - Lagu Pop Hits Indonesia 2026 🌹 | PETIK SORE",
-        "channel": "Petik Sore",
-        "date": "2026-12-31T00:00:38Z"
-      },
-      {
-        "id": "ut7ypPvWD5c",
-        "title": "Lagu Viral TikTok 2026 🎶 Kumpulan Lagu Santai Indonesia Terbaru yang Bikin Hati Makin Tenang",
-        "channel": "LAGU GALAU TERBARU ",
-        "date": "2026-12-30T23:06:51Z"
-      },
-      {
-        "id": "xkMEsahCRjc",
-        "title": "Lagu Santai Viral TikTok 2026 🔥 Lagu Pop Indonesia Terbaru 2026 🎧 Top Hits Indonesia 2026 Mix",
-        "channel": "Alesha Music",
-        "date": "2026-12-30T23:00:08Z"
-      },
-      {
-        "id": "Ga4Yy2LDpPc",
-        "title": "LAGU PAGI HARI ENAK DIDENGAR☀️ Lagu Pop Indonesia Terbaru 2026🎧 Lagu Trending Indonesia 2026 🍃",
-        "channel": "DICARI MUSIC",
-        "date": "2026-12-30T23:00:08Z"
+        "id": "afqpqTwi_Zo",
+        "title": "🔥 SUDAH KENAL RUANG LAGU 77? 🤣 DJ SUNDA TERBARU &amp; BANYOLAN URANG SUNDA!",
+        "channel": "ruang lagu77",
+        "date": "2027-01-01T13:15:52Z"
       }
     ],
     "Denny Caknan": [
+      {
+        "id": "j2nYExw2T_Y",
+        "title": "DENNY CAKNAN TERBARU 2027 🔥 FULL ALBUM LAGU TERBAIK | DAHLIA, PULUNG, LAUT KIDUL, NEGORO ANGIN",
+        "channel": "Lyra Lux",
+        "date": "2027-01-02T07:10:14Z"
+      },
+      {
+        "id": "I34Pi142KGk",
+        "title": "#dennycaknan  #dennycaknanterbaru  #dahlia   #pulung #dennycaknansongs",
+        "channel": "ALJiBi Tv",
+        "date": "2027-01-02T04:53:24Z"
+      },
+      {
+        "id": "sh36OPpucV0",
+        "title": "DJ TIKTOK TERBARU 2026- 🎵DJ DAHLIA - DENNY CAKNAN SLOW BASS VIRAL FYP TIKTOK TERBARU 2026‎",
+        "channel": "DJ Nurul Fvnky",
+        "date": "2027-01-02T03:00:08Z"
+      },
+      {
+        "id": "7zRcXMznAMI",
+        "title": "Full Album Denny Caknan Terbaru 2026- Dahlia, Pulung, Laut Kidul | Enak BuatSantai...",
+        "channel": "lutfi scroll",
+        "date": "2027-01-02T02:10:04Z"
+      },
+      {
+        "id": "4_N6Emd0os4",
+        "title": "FULL ALBUM DENNY CAKNAN TERBARU 2027 | Negoro Angin, Dahlia, Laut Kidul (Viral TikTok)",
+        "channel": "Musik Santaiy",
+        "date": "2027-01-02T00:15:04Z"
+      },
+      {
+        "id": "4VbTXzgZT6w",
+        "title": "#dennycaknan  #dennycaknanterbaru  #dahlia   #pulung #dennycaknansongs",
+        "channel": "ALJiBi Tv",
+        "date": "2027-01-02T00:10:46Z"
+      },
+      {
+        "id": "I7-dKouFaBs",
+        "title": "#dennycaknan  #dennycaknanterbaru  #dahlia   #pulung #dennycaknansongs",
+        "channel": "ALJiBi Tv",
+        "date": "2027-01-02T00:08:17Z"
+      },
+      {
+        "id": "m5HhVB5u5Xk",
+        "title": "#dennycaknan  #dennycaknanterbaru  #critomustahil  #kisinan #dennycaknansongs #laguviral",
+        "channel": "ALJiBi Tv",
+        "date": "2027-01-01T23:59:16Z"
+      },
+      {
+        "id": "vTtJUhpsmfo",
+        "title": "#dennycaknan  #dennycaknanterbaru  #critomustahil  #kisinan #dennycaknansongs #laguviral",
+        "channel": "ALJiBi Tv",
+        "date": "2027-01-01T23:54:36Z"
+      },
+      {
+        "id": "eM9HdEHtatY",
+        "title": "#dennycaknan  #dennycaknanterbaru  #critomustahil  #kisinan #dennycaknansongs #laguviral",
+        "channel": "ALJiBi Tv",
+        "date": "2027-01-01T23:46:57Z"
+      },
+      {
+        "id": "m2kPnXZISSw",
+        "title": "Full Album Denny Caknan Terbaru - Pundhutna Rembulan | Lagu Hits | Dangdut Viral",
+        "channel": "Ciciraca",
+        "date": "2027-01-01T23:15:21Z"
+      },
+      {
+        "id": "KN4sADdGYzY",
+        "title": "Lagu Jawa Viral Terpopuler 2026🔥 | Full Album Lagu Danny Caknan Terbaru Paling di Cari 2026🎵",
+        "channel": "Tongkrongan_musik",
+        "date": "2027-01-01T23:00:24Z"
+      },
+      {
+        "id": "xpxFgeuNLHM",
+        "title": "Musik Santai Buat Kerja: Denny Caknan Full Album Terbaru 2027 | Lagu Jawa Viral Anti Ngantuk",
+        "channel": "slereggean",
+        "date": "2027-01-01T23:00:36Z"
+      },
+      {
+        "id": "NSTGeXlosY4",
+        "title": "DENNY CAKNAN TERBARU 2026 I NEGORO ANGIN I DAHLIA I LAUT KIDUL I FULL ALBUM DANGDUT KOPLO",
+        "channel": "dangdut kekinian",
+        "date": "2027-01-01T23:00:08Z"
+      },
+      {
+        "id": "1qiFVMijfKs",
+        "title": "DENNY CAKNAN TERBARU 2026 I PUNDHUTNA REMBULAN | PULUNG I DAHLIA I  FULL ALBUM LAGU JAWA VIRAL",
+        "channel": "konco dangdutan",
+        "date": "2027-01-01T23:00:22Z"
+      },
+      {
+        "id": "Usaz0SrzVWs",
+        "title": "𝗙𝘂𝗹𝗹 𝗔𝗹𝗯𝘂𝗺 𝗗𝗲𝗻𝗻𝘆 𝗖𝗮𝗸𝗻𝗮𝗻 𝗧𝗲𝗿𝗯𝗮𝗿𝘂 𝟮𝟬𝟮𝟲 | Wirang - Lamunan - Kalih Welasku | Enak Buat Santai",
+        "channel": "Gema Bergoyang",
+        "date": "2027-01-01T22:57:19Z"
+      },
+      {
+        "id": "itYlwLyyUg4",
+        "title": "Pundhutna Rembulan - Denny Caknan (Cover Akustik Gitar) 🎸 | Mugi Irianto",
+        "channel": "Mugi Irianto",
+        "date": "2027-01-01T17:48:50Z"
+      },
+      {
+        "id": "KltsZBIzPsM",
+        "title": "DENNY CAKNAN TERBARU 2026 Full Album | Negoro Angin, Dahlia, Laut Kidul (Viral)",
+        "channel": "sai On",
+        "date": "2027-01-01T17:16:04Z"
+      },
+      {
+        "id": "xT24JeAIWpE",
+        "title": "Denny Caknan Terbaru 2027 - Pundhutna Rembulan | Full Album Musik Jawa Ambyar 1 Jam",
+        "channel": "Sinyal Tubuh",
+        "date": "2027-01-01T15:31:48Z"
+      },
       {
         "id": "91P4Qs-zJ7k",
         "title": "DJ NEGORO ANGIN - DENNY CAKNAN | Dangdut Koplo Terbaru 🔥 #shorts",
         "channel": "Senja Waves",
         "date": "2027-01-01T14:00:24Z"
+      },
+      {
+        "id": "10sHIcuUsmo",
+        "title": "DENNY CAKNAN FULL ALBUM TERBARU 2027🔥NEGORO ANGIN - DAHLIA - LAUT KIDUL (VIRAL TIKTOK)",
+        "channel": "Mimaa & Baba Family",
+        "date": "2027-01-01T12:44:03Z"
       },
       {
         "id": "KzqhuYxdSzs",
@@ -561,22 +681,34 @@
         "date": "2027-01-01T12:15:23Z"
       },
       {
+        "id": "aGr1f9XQgGE",
+        "title": "DENNY CAKNAN TERBARU 2026 Full Album | Negoro Angin, Dahlia, Laut Kidul (Viral TikTok)",
+        "channel": "Keluarga Malikha",
+        "date": "2027-01-01T12:00:31Z"
+      },
+      {
+        "id": "9cD7TCNIN3E",
+        "title": "DENNY CAKNAN FULL ALBUM TERBARU &amp; TERPOPULER 2027 | Dahlia, Cundamani, Sinarengan, Ropang",
+        "channel": "PW Space",
+        "date": "2027-01-01T11:56:57Z"
+      },
+      {
+        "id": "DndJ9wolSUc",
+        "title": "FULL ALBUM DENNY CAKNAN TERBARU 2026 🔥 DAHLIA, PULUNG, LAUT KIDUL, NEGORO ANGIN | LAGU JAWA VIRAL. ",
+        "channel": "Jalan raya clip",
+        "date": "2027-01-01T10:17:26Z"
+      },
+      {
         "id": "-uE7zsIwZYo",
         "title": "FULL MERINDING! Live Konser Denny Caknan - &quot;Negoro Angin&quot; di Bunderan HI (Doakan Menikah 2027)",
         "channel": "Haeru Nasri",
         "date": "2027-01-01T10:03:51Z"
       },
       {
-        "id": "ffvTeOLxQ2E",
-        "title": "DENNY CAKNAN TERBARU 2026 🔥 FULL ALBUM DAHLIA, PULUNG, LAUT KIDUL | LAGU JAWA VIRAL TIKTOK",
-        "channel": " HeartTouch Stories",
-        "date": "2027-01-01T09:53:44Z"
-      },
-      {
-        "id": "3BAM4AlEb-s",
-        "title": "Full Album Denny Caknan Terbaru 2026 – Negoro Anging, Dahlia, Pulung, Laut Kidul | Enak Buat Santai",
-        "channel": "Sebut Aja Netijen",
-        "date": "2027-01-01T07:47:05Z"
+        "id": "okXX2w8KgpE",
+        "title": "DENNY CAKNAN PUNDHUTNA REMBULAN 🌙 Full Album Ambyar Terbaru Tanpa Iklan",
+        "channel": "tasya channel",
+        "date": "2027-01-01T09:12:22Z"
       },
       {
         "id": "eCdY-prtODU",
@@ -595,505 +727,523 @@
         "title": "Lagu Jawa Dahlia , Negoro Angin , Laut Kidul - Denny Caknan Terbaru Full Album ",
         "channel": "MUSIC VIRAL",
         "date": "2027-01-01T05:46:58Z"
-      },
-      {
-        "id": "0FPhbcm-6oc",
-        "title": "TERBARU DENY CAKNAN DI BUNDARAN HI || MALAM TAHUN BARU 2027 #youtubeshorts #dahlia  #denycaknan",
-        "channel": "Aris Arkhan",
-        "date": "2027-01-01T05:42:13Z"
-      },
-      {
-        "id": "hK0nyKKWa7k",
-        "title": "DENNY CAKNAN FULL ALBUM TERBARU 🔥 DAHLIA VIRAL &amp; LAGU TERPOPULER | FULL ALBUM NONSTOP",
-        "channel": "NB CHANNEL",
-        "date": "2027-01-01T05:16:06Z"
-      },
-      {
-        "id": "E-WePKuwsGE",
-        "title": "DAHLIA DENNY CAKNAN MENGHIBUR PENONTON TAHUN BARU DII HII, JAKARTA @rumahkuindonesia68",
-        "channel": "rumahku indonesia",
-        "date": "2027-01-01T03:20:54Z"
-      },
-      {
-        "id": "gsN5vIA2K4E",
-        "title": "Full Album Denny Caknan Terbaru 2026 – Dahlia, Pulung, Laut Kidul | Enak Buat Santai lur",
-        "channel": "Lofi Nights 90s",
-        "date": "2027-01-01T03:00:33Z"
-      },
-      {
-        "id": "hxiYgf38PCY",
-        "title": "Full Album Denny Caknan Terbaru 2026 – Dahlia, Pulung, Laut Kidul | Enak Buat Santai lur",
-        "channel": "Dayang Ser",
-        "date": "2027-01-01T03:00:37Z"
-      },
-      {
-        "id": "Bkag1ZVqJAQ",
-        "title": "Full Album Denny Caknan Terbaru 2026 – Dahlia, Pulung, Laut Kidul | Enak Buat Santai lur",
-        "channel": "Rainvera Cabin",
-        "date": "2027-01-01T03:00:33Z"
-      },
-      {
-        "id": "BjxtYRoFfaE",
-        "title": "Full Album Denny Caknan Terbaru 2026 – Dahlia, Pulung, Laut Kidul | Enak Buat Santai lur",
-        "channel": "Senja Akustik",
-        "date": "2027-01-01T03:00:01Z"
-      },
-      {
-        "id": "3atZF8yh_KM",
-        "title": "DJ TIKTOK TERBARU 2027🎵DJ NEGORO ANGIN - DENNY CAKNAN🎵DJ TERBELAH JADI DUA🎵DJ DAHLIA🎵LAUT KIDUL",
-        "channel": "Cloudline Audio",
-        "date": "2027-01-01T01:45:00Z"
-      },
-      {
-        "id": "n2gtAAa7fTw",
-        "title": "#dennycaknan  #dennycaknanterbaru  #kisinan  #kisinan2 #dennycaknansongs #laguviral",
-        "channel": "ALJiBi Tv",
-        "date": "2027-01-01T01:16:16Z"
-      },
-      {
-        "id": "mN7eA26ByX8",
-        "title": "DJ TIKTOK TERBARU 2027🎵NEGORO ANGIN - DENNY CAKNAN🎵TERBELAH JADI DUA SLOW REMIX🔥",
-        "channel": "DJ AKsara fvnky",
-        "date": "2027-01-01T01:00:37Z"
-      },
-      {
-        "id": "JXlz0Vn6yiU",
-        "title": "DENNY CAKNAN TERBARU 2026 Full Album | Negoro Angin, Dahlia, Laut Kidul (Viral TikTok)",
-        "channel": "AGIP STUDIO ",
-        "date": "2027-01-01T01:00:23Z"
-      },
-      {
-        "id": "Bz1jLlFq-wU",
-        "title": "#dennycaknan  #dennycaknanterbaru  #kisinan  #kisinan2 #dennycaknansongs #laguviral",
-        "channel": "ALJiBi Tv",
-        "date": "2027-01-01T00:24:57Z"
-      },
-      {
-        "id": "qJq8wUKxwrc",
-        "title": "DENNY CAKNAN TERBARU 2026 Full Album | Negoro Angin, Dahlia, Laut Kidul (Viral TikTok) FULL ALBUM",
-        "channel": "Joy Alvin Story",
-        "date": "2027-01-01T00:00:31Z"
-      },
-      {
-        "id": "hTp1bB2mM04",
-        "title": "Kompilasi 70 Lagu Jawa Pilihan Terbaru 2026 Nonstop – Denny Caknan, GuyonWaton, Happy Asmara",
-        "channel": "Akisore99",
-        "date": "2027-01-01T00:00:15Z"
-      },
-      {
-        "id": "Qg2BicRh2M4",
-        "title": "DJ TIKTOK TERBARU 2026- 🎵DJ DAHLIA - DENNY CAKNAN🎵DJ AMNESIA AL GHAZALI - SIAPAKAH DIA BERSAMAMU",
-        "channel": "Elsi Fvnky",
-        "date": "2027-01-01T00:00:25Z"
-      },
-      {
-        "id": "Ipz9NC87IRI",
-        "title": "Full Album Denny Caknan Terbaru 2026 | Satru - Sanes - Madiun Ngawi | Enak Buat Santai",
-        "channel": "Selasar Senyap",
-        "date": "2026-12-31T23:57:32Z"
-      },
-      {
-        "id": "6nNt4SFc9dI",
-        "title": "DENNY CAKNAN &amp; BELLA BONITA KOREO VIRAL DAHLIA #dennycaknan #bellabonita #dahlia #shorts #laguviral",
-        "channel": "Raja Ratu Musik",
-        "date": "2026-12-31T23:16:27Z"
-      },
-      {
-        "id": "EgFZbJd4Hv0",
-        "title": "DENNY CAKNAN TERBARU 2026 I DAHLIA I PULUNG I LAUT KIDUL I FULL ALBUM VIRAL TIKTOK",
-        "channel": "konco dangdutan",
-        "date": "2026-12-31T23:00:28Z"
-      },
-      {
-        "id": "S5FvMU2p9QI",
-        "title": "FULL ALBUM DENNY CAKNAN TERBARU 2026 🎶 | Dahlia, Pulung, Laut Kidul – Teman Santai Terbaik ",
-        "channel": "WooWok",
-        "date": "2026-12-31T23:00:33Z"
-      },
-      {
-        "id": "nqhdweXMZMc",
-        "title": "Full Album Lagu Danny Caknan Terbaru 2026🔥 | Dahlia Viral Terpopuler Spotify Lagu Jawa 2026🎵",
-        "channel": "Tongkrongan_musik",
-        "date": "2026-12-31T23:00:33Z"
-      },
-      {
-        "id": "PgAK8PbM9Hk",
-        "title": "🔴LIVE: Malam Tahun Baru 2027 di Jakarta | Konser, 2.027 Drone Show &amp; Kembang Api Bundaran HI",
-        "channel": "Kreovox",
-        "date": "2026-12-31T21:21:45Z"
-      },
-      {
-        "id": "0Hs-aZL4Wps",
-        "title": "DENNY CAKNAN FULL ALBUM TERBARU - PUNDHUTNA REMBULAN - PULUNG - DAHLIA - NEGORO ANGIN - TANPA IKLAN",
-        "channel": "Lintas Suasana",
-        "date": "2026-12-31T21:00:03Z"
       }
     ],
     "OM Adella": [
       {
-        "id": "Q9Ye4DGWtn8",
-        "title": "Perform Om Adella Gebyar Tahun Baru Live Pantai Angsana 1 Januari 2026 #adella #dangdut #omadella",
-        "channel": "MS_MUSIC97",
-        "date": "2027-01-01T15:51:32Z"
+        "id": "I_c61GGwb0M",
+        "title": "🔥 OM ADELLA TERBARU 2027 FULL ALBUM MUTIARA - SIAPA DI HATIMU DANGDUT KOPLO TERPOPULER",
+        "channel": "Rizqi Akbar Syah",
+        "date": "2027-01-02T07:07:03Z"
       },
       {
-        "id": "_GAs9_OQjZQ",
-        "title": "Suaranya pernah dibayar cuma lima puluh ribu. 🎤 #music #musica #shorts #omadella #jombang",
-        "channel": "Bahas Sana Sini Yuk",
-        "date": "2027-01-01T13:33:58Z"
+        "id": "fCsxRa4DOOA",
+        "title": "mas joko.... @OM ADELLA OFFICIAL",
+        "channel": "Difarina",
+        "date": "2027-01-02T06:13:29Z"
       },
       {
-        "id": "Ny7elqSVa3Q",
-        "title": "MUTIARA -DIFARINA INDRA FT FENDIK ADELLA -OM ADELLA",
-        "channel": "OM ADELLA ",
-        "date": "2027-01-01T13:05:31Z"
-      },
-      {
-        "id": "0nK2rrxdhZs",
-        "title": "OM ADELLA TERBARU 2026 🔥 MUTIARA - RINDUNYA HATIKU | FULL ALBUM DANGDUT KOPLO TERPOPULER",
-        "channel": "Musical Songs",
-        "date": "2027-01-01T12:42:28Z"
-      },
-      {
-        "id": "D4j-CgBAXJg",
-        "title": "Konser Adella di hentikan karena hujan besar",
-        "channel": "Kodok viral",
-        "date": "2027-01-01T10:50:45Z"
-      },
-      {
-        "id": "0V_MWmE41Oc",
-        "title": "Banjir Kepung Area Panggung OM Adella di NCM Group Suradadi Tegal",
-        "channel": "MATA MELEK",
-        "date": "2027-01-01T10:25:44Z"
-      },
-      {
-        "id": "XJPC868Yxd4",
-        "title": "NGAJENI - Cantika Nuswantoro Adella || OM ADELLA #dangdut #omadellaterbaru #cantikanuswantoro",
-        "channel": "OM ADELLA",
-        "date": "2027-01-01T10:00:08Z"
-      },
-      {
-        "id": "VNp2yOmkIS8",
-        "title": "Fira Azahra | Om Adella : Aku Mah Apa Atuh ( live di Bali ).",
-        "channel": "Midi Urip",
-        "date": "2027-01-01T09:29:42Z"
-      },
-      {
-        "id": "YUqGsn94eGM",
-        "title": "Tak Mungkin - Trio Adella (Om Adella) #dangdutkoplo #omadella #musica #coversong #fyp #viral",
-        "channel": "NDUSEL-ID",
-        "date": "2027-01-01T08:27:13Z"
-      },
-      {
-        "id": "Pyj5E2BPfXU",
-        "title": "MENDUA - Difarina Indra Adella #Shorts",
-        "channel": "Knet Aja",
-        "date": "2027-01-01T08:01:50Z"
-      },
-      {
-        "id": "nqFTDPFLRiY",
-        "title": "GIZKA MADYANA - BUKAN TAK MAMPU | NCM GROUP DUWE GAWE | OM ADELLA LIVE SURADADI TEGAL",
+        "id": "kNoyGDEertI",
+        "title": "FENDIK FT. FIRA AZZAHRA - PUING PUING | NCM GROUP DUWE GAWE | OM ADELLA LIVE SURADADI TEGAL",
         "channel": "REN’S CHANNEL",
-        "date": "2027-01-01T08:00:29Z"
+        "date": "2027-01-02T06:00:26Z"
       },
       {
-        "id": "xULHMm0fD58",
+        "id": "MLekZhf0hiI",
         "title": "#omadellaterbaru #lusyanajelita",
         "channel": "ALL PRO",
-        "date": "2027-01-01T07:44:05Z"
+        "date": "2027-01-02T05:11:46Z"
       },
       {
-        "id": "VCwDT4Eb8PY",
-        "title": "#omadellaterbaru #lusyanajelita",
-        "channel": "ALL PRO",
-        "date": "2027-01-01T07:44:05Z"
+        "id": "uFxPhIwJKfg",
+        "title": "Anggun Winata | Om Adella : Mutiara ( Live di Bali ).",
+        "channel": "Midi Urip",
+        "date": "2027-01-02T04:08:33Z"
       },
       {
-        "id": "iW4fzv_ax8A",
-        "title": "OM ADELLA TERBARU 2026 NO IKLAN,SALAH,MUTIARA,LUMPUR DAN BERLIAN",
-        "channel": "Lentera Sirah",
-        "date": "2027-01-01T06:20:09Z"
+        "id": "3UnAAl5Sgu0",
+        "title": "Rapenak rapenakkk 🤩💃💃💃💃 #adella #dangdut #omadellaterbaru #difarinaindra",
+        "channel": "Akuoyi Channel",
+        "date": "2027-01-02T03:54:08Z"
       },
       {
-        "id": "qs70oUvfZEA",
-        "title": "All Artis Om Adella Sudah sampai Di Kalimantan Selatan persiapan Gebyar Tahun Baru di Pantai Angsana",
-        "channel": "MS_MUSIC97",
-        "date": "2027-01-01T04:16:27Z"
+        "id": "NbIu2LnrnhQ",
+        "title": "OM ADELLA TERBARU 2027 | &quot; CINTA &amp; AIR MATA &quot; Tasya Rosmala, Difarina Indra | ADELLA FULL ALBUM 2027",
+        "channel": "Maz Omat Ar Rozacq",
+        "date": "2027-01-02T02:54:50Z"
       },
       {
-        "id": "-GEUymoHQhs",
-        "title": "🔥🔥Menyala Mba Lusyana Jelita 💃🏻|| [Live in bali] #omadella #dangdutkoplo #shorts",
-        "channel": "OllawPA",
-        "date": "2027-01-01T03:27:21Z"
+        "id": "HxBflqBD8Lk",
+        "title": "IDOL IDOL -DIFARINA INDRA OM ADELLA",
+        "channel": "OM ADELLA ",
+        "date": "2027-01-02T02:32:09Z"
       },
       {
-        "id": "-GaVw5DYGxk",
-        "title": "OM ADELLA TERBARU 2026 __ SALAH APA - MUTIARA - NEGORO ANGIN __ FULL ALBUM DANGDUT KOPLO TERBARU",
-        "channel": "Ais Fvnky",
-        "date": "2027-01-01T01:42:01Z"
+        "id": "sEYzvxU2Nhs",
+        "title": "OM ADELLA TERBARU 2027 | MUTIARA - SALAH APA | FULL ALBUM DANGDUT KOPLO TERBARU",
+        "channel": "Cika anatasya ",
+        "date": "2027-01-02T02:00:23Z"
       },
       {
-        "id": "fXtxLfJ6AmM",
-        "title": "MAWAR DI TANGAN - TABAH || OM ADELLA TERBARU || FULL ALBUM DANGDUT KOPLO TERBARU 2026",
-        "channel": "Satria Music",
-        "date": "2027-01-01T01:00:04Z"
+        "id": "yyTNwAXssQw",
+        "title": "BADAI BIRU - SESAL || OM ADELLA TERBARU FULL ALBUM 2026 | FULL DANGDUT KOPLO",
+        "channel": "Sintia Dewi",
+        "date": "2027-01-02T01:45:12Z"
       },
       {
-        "id": "mw8VUzrP0hU",
-        "title": "TABAH - DIBALIK PENANTIAN || TERBARU OM ADELLA FULL ALBUM  2026 | FULL DANGDUT KOPLO",
-        "channel": "PLAY ONE MUSIC",
-        "date": "2027-01-01T01:00:03Z"
+        "id": "zIBCdRk3pXI",
+        "title": "EMANG DASAR - Difarina Indra Adella Ft. Cantika Nuswantoro Adella #Shorts",
+        "channel": "Knet Aja",
+        "date": "2027-01-02T01:15:13Z"
       },
       {
-        "id": "lhmOUMXCBUM",
-        "title": "OM ADELLA TERBARU 2026 | SALAH APA - MUTIARA | FULL ALBUM DANGDUT KOPLO TERBARU",
-        "channel": "Dangdut Senja",
-        "date": "2027-01-01T01:00:05Z"
+        "id": "74gVa12hc5U",
+        "title": "BAHTERA CINTA -DIFARINA INDRA FT FENDIK ADELLA -OM ADELLA",
+        "channel": "OM ADELLA ",
+        "date": "2027-01-02T01:04:51Z"
       },
       {
-        "id": "hUELUvIPjSg",
-        "title": "OM ADELLA TERBARU 2026 || AKU DILAHIRKAN UNTUK SIAPA - HITAM BUKAN PUTIH | FULL ALBUM DANGDUT KOPLO",
-        "channel": "Dangdut Kelontong",
-        "date": "2027-01-01T01:00:00Z"
+        "id": "nWO_Q42G2Vw",
+        "title": "LUSYANA JELITA -OM ADELLA",
+        "channel": "CANTIKA NUSWANTORO CHANNEL",
+        "date": "2027-01-02T01:02:15Z"
       },
       {
-        "id": "8nphSPKfLJU",
-        "title": "SIAPA DIHATIMU - SALAH APA || OM ADELLA TERBARU FULL ALBUM  2026 | FULL DANGDUT KOPLO",
-        "channel": "ZONA MUSIC ID",
-        "date": "2027-01-01T01:00:07Z"
+        "id": "TfVziEoFl0g",
+        "title": "CANTIKA NUSWANTORO FT DIFARINA INDRA OM ADELLA",
+        "channel": "CANTIKA NUSWANTORO CHANNEL",
+        "date": "2027-01-02T00:52:19Z"
       },
       {
-        "id": "Pca1nI5OXQE",
-        "title": "SI KECIL - DIBALIK PENANTIAN || OM ADELLA TERBARU 2026 || FULL ALBUM DANGDUT KOPLO POPULER",
-        "channel": "MATA DANGDUT A1",
-        "date": "2027-01-01T00:30:16Z"
-      },
-      {
-        "id": "5w6KyY8jb4s",
-        "title": "LUSYANA JELITA -DIBALIK PENANTIAN | OMADELLA LIVE #dibalikpenantian #lusyanajelita #omadella #fyp",
-        "channel": "Alin Channel06-99",
-        "date": "2027-01-01T00:16:14Z"
-      },
-      {
-        "id": "y76fydc0LUo",
-        "title": "TAJAMNYA KARANG - PERTEMUAN 2 || OM ADELLA FULL ALBUM DANDUT TERBARU 2026",
-        "channel": "TANDA MUSIC CLASIC",
-        "date": "2027-01-01T00:15:28Z"
-      },
-      {
-        "id": "EAU_Rfm1aB0",
-        "title": "GHIBAH - TABAH - SESAL || OM ADELLA TERBARU || DANGDUT KOPLO FULL ALBUM TERBARU 2026",
-        "channel": "DANGDUT BERTELUR",
-        "date": "2027-01-01T00:00:05Z"
-      },
-      {
-        "id": "U6xQmZizFks",
-        "title": "SYAHDU!! OM ADELLA FULL ALBUM DANGDUT TERBARU 2026 || DENDAM KEBENCIAN - DIBALIK PENANTIAN",
-        "channel": "NADA DANGDUT",
-        "date": "2027-01-01T00:00:18Z"
-      },
-      {
-        "id": "ptGem0uwDcs",
-        "title": "OM ADELLA TERBARU 2026 | DIFARINA INDRA - SABAR,DAHLIA,LAUT KIDUL",
-        "channel": "Putra Gading",
-        "date": "2027-01-01T00:00:13Z"
-      },
-      {
-        "id": "EFvFc2Sjoo4",
-        "title": "OM ADELLA TERBARU 2026 | BADAI BIRU - SESAL - UNTUK APA LAGI | FULL ALBUM DANGDUT KOPLO",
+        "id": "xkdh3eQ3CQk",
+        "title": "OM ADELLA TERBARU 2026 | TABIR KEPALSUAN - SESAL - TABAH | FULL ALBUM DANGDUT KOPLO",
         "channel": "Sahabat Nada Pro",
-        "date": "2027-01-01T00:00:04Z"
+        "date": "2027-01-02T00:00:13Z"
       },
       {
-        "id": "duBoG-59rp8",
-        "title": "OM ADELLA FULL ALBUM TERBARU 2027 || NEGORO ANGIN - SEKTI - GADIS MANIS KALIMANATAN || Tanpa Iklan",
-        "channel": "Danil Unlocked",
-        "date": "2027-01-01T00:00:32Z"
+        "id": "aPF8XGaT2Qk",
+        "title": "ONCOM GONDRONG - AISHITERU 3 | OM ADELLA TERBARU 2027 | FULL ALBUM DANGDUT KOPLO TERBARU",
+        "channel": "Mangdan",
+        "date": "2027-01-02T00:00:09Z"
+      },
+      {
+        "id": "arwGDfGPG_c",
+        "title": "OM ADELLA FULL ALBUM TERBARU 2026 | AKU DILAHIRKAN UNTUK SIAPA - HITAM PUTIH | DANGDUT KOPLO TERBARU",
+        "channel": "Dangdut Core",
+        "date": "2027-01-02T00:00:37Z"
+      },
+      {
+        "id": "TbT9GSdMQIU",
+        "title": "OM ADELLA TERBARU 2026 | DIFARINA INDRA - LAUT KIDUL,SABAR,DENOK ",
+        "channel": "Putra Gading",
+        "date": "2027-01-02T00:00:01Z"
+      },
+      {
+        "id": "xmH0RSqc9Ww",
+        "title": "NEGORO ANGIN - MUTIARA || OM ADELLA TERBARU || DANGDUT KOPLO FULL ALBUM TERBARU 2026",
+        "channel": "DANGDUT BERTELUR",
+        "date": "2027-01-02T00:00:37Z"
+      },
+      {
+        "id": "KVaIJNAkqIQ",
+        "title": "LUMPUR DAN BERLIAN - MUTIARA || OM ADELLA TERBARU 2026 || FULL ALBUM DANGDUT KOPLO",
+        "channel": "NONA LILIY VIVIAN",
+        "date": "2027-01-01T23:30:25Z"
+      },
+      {
+        "id": "pIvmAMYN1Y0",
+        "title": "MUSIBAH - TABAH || OM ADELLA FULL ALBUM DANGDUT KOPLO POPULER TERBARU 2026",
+        "channel": "DANGDUT BOSS",
+        "date": "2027-01-01T23:30:12Z"
+      },
+      {
+        "id": "XAmvdOpZer4",
+        "title": "CAMELIA - GALA GALA || OM ADELLA FULL ABUM _ DANGDUT KOPLO TERBARU 2026",
+        "channel": "AURORA DANGDUT",
+        "date": "2027-01-01T23:30:35Z"
+      },
+      {
+        "id": "Tp4tjEp4wJA",
+        "title": "TABIR KEPALSUAN - SESAL || OM ADELLA TERBARU FULL ALBUM 2026 | FULL DANGDUT KOPLO",
+        "channel": "DERMAGA DANGDUT",
+        "date": "2027-01-01T23:30:22Z"
+      },
+      {
+        "id": "j5AT7iLhgP8",
+        "title": "OM ADELLA MUSIC TERBARU FUL ALBUM | SALAH APA - MUTIARA - DERMAGA CNTA - LUMPUR DAN BERLIAN - DAHLIA",
+        "channel": "King Koplo",
+        "date": "2027-01-01T23:15:28Z"
+      },
+      {
+        "id": "pr08_Zi9tc8",
+        "title": "UNTUK APA LAGI - TABAH - BUKAN YANG PERTAMA || OM ADELLA TERBARU FULL ALBUM 2026",
+        "channel": "Republik Music",
+        "date": "2027-01-01T23:15:39Z"
+      },
+      {
+        "id": "DLVvxqTMkMg",
+        "title": "OM ADELLA FULL ALBUM 2026 | DIBALIK PENANTIAN - TABAH - SESAL | DANGDUT KOPLO TERBARU",
+        "channel": "KokopAn Dangdut",
+        "date": "2027-01-01T23:00:24Z"
+      },
+      {
+        "id": "ygHitEXBilE",
+        "title": "OM ADELLA FULL ALBUM TERBARU 2026 | DELIMA - GELAS RETAK - SOPIR TAKSI DAN GADIS DESA - BENCI",
+        "channel": "Rawan Ganks",
+        "date": "2027-01-01T23:00:39Z"
+      },
+      {
+        "id": "USnaWBy4l1M",
+        "title": "OM ADELLA TERBARU 2026🎵SIA SIA MENGHARAP CINTAMU - MERAYU TUHAN - OBATI RINDUKU - REMBULAN MALAM",
+        "channel": "DANGDUT PESONA",
+        "date": "2027-01-01T23:00:04Z"
+      },
+      {
+        "id": "Oxgz-MTepCw",
+        "title": "TABAH - CEMARA BIRU || OM ADELLA DANGDUT KOPLO TERBARU FULL ALBUM 2026",
+        "channel": "RODA NADA YT",
+        "date": "2027-01-01T23:00:09Z"
+      },
+      {
+        "id": "q0hgq4edxMk",
+        "title": "IKHLAS NAMUN TERLUKA - LUMPUR DAN BERLIAN || OM ADELLA TERBARU FULL ALBUM  2026 | FULL DANGDUT KOPLO",
+        "channel": "NADA HUNTER MUSIC",
+        "date": "2027-01-01T22:45:20Z"
       }
     ],
     "Dangdut": [
       {
-        "id": "gAShU6naEjQ",
-        "title": "Full Musik Dangdut Koplo terbaru",
-        "channel": "GOYANG - IN",
-        "date": "2027-01-01T15:43:03Z"
+        "id": "R18z3u-YxLM",
+        "title": "CEK SOUND KOPLO JARANAN TERBARU‼️ BASS GLERRR, SUARA JERNIH BIKIN NAGIH",
+        "channel": "Ruang Musik Official",
+        "date": "2027-01-02T05:34:32Z"
       },
       {
-        "id": "595uAB26pgc",
-        "title": "LAKSMI - INI RINDU | Bass Horeg Paling Dicari #shorts #koplo #dangdut",
-        "channel": "DangdutMania AI",
-        "date": "2027-01-01T15:31:09Z"
-      },
-      {
-        "id": "Fng5b-32Q-A",
-        "title": "IPANK - DJ BREAKBEAT | Dangdut Koplo Terbaru 🔥 #shorts",
-        "channel": "Bass Malam Senja",
-        "date": "2027-01-01T14:00:09Z"
-      },
-      {
-        "id": "91P4Qs-zJ7k",
-        "title": "DJ NEGORO ANGIN - DENNY CAKNAN | Dangdut Koplo Terbaru 🔥 #shorts",
-        "channel": "Senja Waves",
-        "date": "2027-01-01T14:00:24Z"
-      },
-      {
-        "id": "0K-M844r1Xs",
-        "title": "SIAPA DIRIMU - DJ BREAKBEAT | Dangdut Koplo Terbaru 🔥 #shorts",
-        "channel": "Kaset Senja 90",
-        "date": "2027-01-01T14:00:27Z"
-      },
-      {
-        "id": "xONlfudpLwI",
-        "title": "MUTIARA - DJ BREAKBEAT | Dangdut Koplo Terbaru 🔥 #shorts",
+        "id": "lzR_ijAO4xM",
+        "title": "SALAH APA - DJ BREAKBEAT | Dangdut Koplo Terbaru 🔥 #shorts",
         "channel": "Senja Bersholawat",
-        "date": "2027-01-01T14:00:16Z"
+        "date": "2027-01-02T05:00:37Z"
       },
       {
-        "id": "WXZd_UZs_RM",
-        "title": "Ndoro Ayu - Ajeng Febria | Dangdut Koplo Terbaru 2027",
-        "channel": "Denmas Jum",
-        "date": "2027-01-01T13:00:02Z"
+        "id": "oHHxcIagvH8",
+        "title": "MUTIARA - DJ BREAKBEAT | Dangdut Koplo Terbaru 🔥 #shorts",
+        "channel": "Kaset Senja 90",
+        "date": "2027-01-02T05:00:10Z"
       },
       {
-        "id": "OnHXdBdzILU",
-        "title": "Malam Pertama Tahun Ini, Chatmu Tak Datang 🌙 Koplo Ambyar Malam #shorts",
-        "channel": "Populer Music Indo",
-        "date": "2027-01-01T13:00:16Z"
+        "id": "3uL76MiPbzo",
+        "title": "DJ ANAK KAMPUNG KERJAKU KERJA MOTONG - DJ AMOYCAN RMX | Dangdut Koplo Terbaru 🔥 #shorts",
+        "channel": "Senja Waves",
+        "date": "2027-01-02T05:00:34Z"
       },
       {
-        "id": "GDbaqjxx31c",
-        "title": "💃Lungo Tanpo Kabar - Dangdut Koplo Palapa Terbaru 2026 | Lagu Jawa Viral Bikin Nyess",
-        "channel": "Koplo Lovers",
-        "date": "2027-01-01T13:00:22Z"
+        "id": "AkYTciAjNg0",
+        "title": "SIAPA DIRIMU - DJ BREAKBEAT | Dangdut Koplo Terbaru 🔥 #shorts",
+        "channel": "Bass Malam Senja",
+        "date": "2027-01-02T05:00:10Z"
       },
       {
-        "id": "rdNxarTKZq8",
-        "title": "Penabur Cinta ❤️ Dangdut Koplo Ambyar Vokal Wanita Viral Terbaru #shorts",
-        "channel": "Senandung Kenangan Dangdut",
-        "date": "2027-01-01T12:30:12Z"
+        "id": "zCX6tmX9-jg",
+        "title": "DJ TEH HIJAU - TULUS SLOW REMIX | Dangdut Koplo Terbaru 🔥 #shorts",
+        "channel": "Senja Waves",
+        "date": "2027-01-02T05:00:08Z"
       },
       {
-        "id": "g0zMuFJNYQg",
-        "title": "Negoro Angin - Ajeng Febria | Dangdut Koplo Terbaru 2027",
-        "channel": "Denmas Jum",
-        "date": "2027-01-01T12:30:13Z"
+        "id": "HIfFFUKhswo",
+        "title": "SALAH APA - DJ BREAKBEAT | Dangdut Koplo Terbaru 🔥 #shorts",
+        "channel": "Kaset Senja 90",
+        "date": "2027-01-02T05:00:09Z"
       },
       {
-        "id": "3CCQI4o7agk",
-        "title": "DJ Remix Terbaru 2027 🔥 Bass Nendang Buat Joget Dangdut Koplo #shorts",
-        "channel": "Selasar Remix",
-        "date": "2027-01-01T12:00:17Z"
+        "id": "XxalU3zz1fk",
+        "title": "IPANK - DJ BREAKBEAT | Dangdut Koplo Terbaru 🔥 #shorts",
+        "channel": "Senja Bersholawat",
+        "date": "2027-01-02T05:00:31Z"
       },
       {
-        "id": "1j6LTO4kD8U",
-        "title": "GUEDE MEN AJENG FEBRIA #shorts #dangdut #dangdutkoplo #ajengfebria #fyp",
-        "channel": "Sekolah Sosmed",
-        "date": "2027-01-01T12:00:10Z"
+        "id": "-agr71DaEDQ",
+        "title": "MUTIARA - DJ BREAKBEAT | Dangdut Koplo Terbaru 🔥 #shorts",
+        "channel": "Bass Malam Senja",
+        "date": "2027-01-02T05:00:02Z"
       },
       {
-        "id": "mj4J2OpN9HE",
-        "title": "DANGDUT KOPLO TERBARU 2026 - Secangkir Teh Hangat Berdua | Musik Cbn",
-        "channel": "Musik Cbn",
-        "date": "2027-01-01T12:00:36Z"
+        "id": "6dWtoyP1pok",
+        "title": "Kenangan Terbawa Angin Malam ❤️ Dangdut Koplo Terbaru dan Viral 2027 | Enak Didengar, Bikin Asyik",
+        "channel": "Nansi channel",
+        "date": "2027-01-02T04:00:19Z"
       },
       {
-        "id": "k4zaYsD6F98",
-        "title": "KEYLA AMERDA - GORESAN LUKA sudah tayang Ytc MAHESA Official  #dangdutkoplo #dangdut",
-        "channel": "MAHESA Official",
-        "date": "2027-01-01T11:00:00Z"
-      },
-      {
-        "id": "jb6LvhxNVfo",
-        "title": "RINDU MADINAH || SHOLAWAT CEKSOUND ADEM TRAP HADROH KOPLO TERBARU DJ",
-        "channel": "ngabret21",
-        "date": "2027-01-01T10:17:59Z"
-      },
-      {
-        "id": "0oTimV0tdLw",
-        "title": "DANGDUT KOPLO TERBARU 🔥 Teman Ngopi &amp; Teman Santai | Lagu Koplo Enak Didengar",
-        "channel": "Koplo Asmara",
-        "date": "2027-01-01T09:00:23Z"
-      },
-      {
-        "id": "zQUSYe0uSd0",
-        "title": "𝘾𝘼𝙈𝙋𝙐𝙍𝙎𝘼𝙍𝙄 𝘿𝘼𝙉𝙂𝘿𝙐𝙏 𝙆𝙊𝙋𝙇𝙊 𝙏𝙀𝙍𝘽𝘼𝙍𝙐 𝙉𝙀𝙒 𝘼𝙍𝙄𝙎𝙏𝘼 𝙈𝙐𝙎𝙄𝘾 𝘽𝘼𝙉𝙅𝘼𝙍𝙉𝙀𝙂𝘼𝙍𝘼 || 𝙇𝙄𝙑𝙀 🔴 𝙆𝙀𝘿𝙐𝙉𝙂𝙍𝙀𝙅𝘼 - 𝘾𝙄𝙇𝘼𝘾𝘼𝙋",
-        "channel": "𝙉𝙚𝙬 𝘼𝙧𝙞𝙨𝙩𝙖 𝙈𝙪𝙨𝙞𝙘",
-        "date": "2027-01-01T07:48:04Z"
-      },
-      {
-        "id": "tKrXmaQQgPY",
-        "title": "Siang Tahun Baru, Makan Sendiri Lagi 🍱 Koplo Galau #shorts",
-        "channel": "Populer Music Indo",
-        "date": "2027-01-01T06:00:34Z"
-      },
-      {
-        "id": "E9KFPkHADiU",
-        "title": "PUSING LIAT KAMU 😂 | Dangdut Koplo Remix Kocak Abis Bikin Ngakak",
-        "channel": "NADA SENJA",
-        "date": "2027-01-01T05:01:43Z"
-      },
-      {
-        "id": "1bm3lPMgwcI",
-        "title": "Viral - Biarlah Merana - Dangdut Koplo Terbaru",
-        "channel": "Dangdut Verse",
-        "date": "2027-01-01T04:22:29Z"
-      },
-      {
-        "id": "iFwZ9zevHU8",
-        "title": "Mansyur S - Air Tuba #liriklagu #shorts #dangdut",
+        "id": "1U1lTmcg1KE",
+        "title": "Mansyur S - Air Tuba #shorts #dangdut",
         "channel": "Suling Vibes",
-        "date": "2027-01-01T04:00:02Z"
+        "date": "2027-01-02T04:00:36Z"
       },
       {
-        "id": "lWuyMBPx5aI",
-        "title": "FULL ALBUM DANGDUT REMIX TERBARU 🔥 VIRAL TIKTOK-CINTA DI UJUNG PENANTIAN",
-        "channel": "GHANIYA MUSIK15",
-        "date": "2027-01-01T04:00:09Z"
+        "id": "sEYzvxU2Nhs",
+        "title": "OM ADELLA TERBARU 2027 | MUTIARA - SALAH APA | FULL ALBUM DANGDUT KOPLO TERBARU",
+        "channel": "Cika anatasya ",
+        "date": "2027-01-02T02:00:23Z"
       },
       {
-        "id": "4Qr6_qIfvRc",
-        "title": "DANGDUT KOPLO TERBARU 2027 🔥 FULL ALBUM NONSTOP FULL BASS | JOGET AMBYAR PALING ENAK",
-        "channel": "Ordinary Logs",
-        "date": "2027-01-01T03:42:43Z"
-      },
-      {
-        "id": "wJ-xZVouXcs",
-        "title": "CEK SOUND DANGDUT KOPLO FULL BASS MALAM TAHUN BARU 2027 INSTRUMENT RANCAK",
-        "channel": "Cek Sound Again",
-        "date": "2027-01-01T03:18:22Z"
-      },
-      {
-        "id": "lhmOUMXCBUM",
-        "title": "OM ADELLA TERBARU 2026 | SALAH APA - MUTIARA | FULL ALBUM DANGDUT KOPLO TERBARU",
-        "channel": "Dangdut Senja",
-        "date": "2027-01-01T01:00:05Z"
-      },
-      {
-        "id": "Byh4sCjZ7Ig",
-        "title": "OM ADELLA - DANGDUT KOPLO TERBARU TRENDING VIRAL TIKTOK🔥MUTIARA ~ LUMPUR DAN BERLIAN ~ DERMAGA CINTA",
-        "channel": "Dangdut Vlog",
-        "date": "2027-01-01T00:00:31Z"
-      },
-      {
-        "id": "eXKpAQ1LwYI",
-        "title": "OM ADELLA TERBARU 2026 | MUTIARA - RINDUNYA HATIKU | FULL ALBUM DANGDUT KOPLO TERBARU",
-        "channel": "Sahabat Dangdut",
-        "date": "2026-12-31T23:30:08Z"
-      },
-      {
-        "id": "1GA1-a2sqKg",
+        "id": "b9vG2P5Oy34",
         "title": "💃Lungo Tanpo Kabar - Dangdut Koplo Palapa Terbaru 2026 | Lagu Jawa Viral Bikin Nyess",
         "channel": "Koplo Lovers",
-        "date": "2027-01-01T01:00:11Z"
+        "date": "2027-01-02T01:00:06Z"
       },
       {
-        "id": "m_q851ZTtvg",
-        "title": "BUKAN TAK MAMPU - Dangdut Koplo KARAOKE Cover Suling Recorder",
-        "channel": "New Kang Eka STI",
-        "date": "2027-01-01T00:00:21Z"
+        "id": "OGFpLA43SCk",
+        "title": "DANGDUT KOPLO TERBARU 2026 FULL BASS SANGAT MERDU ENAK BUAT JOGED | COVER PUSAT RAMPAK",
+        "channel": "Zona DJ Remix",
+        "date": "2027-01-02T00:00:26Z"
+      },
+      {
+        "id": "8yJ3emYUFeM",
+        "title": "DANGDUT KOPLO TERBARU 2026 - SERIBU KALI SAYANG, SIAPA DIHATIMU, MUTIARA - AJENG FEBRIA FULL ALBUM",
+        "channel": "SELENDANG KOPLO",
+        "date": "2027-01-01T23:30:38Z"
+      },
+      {
+        "id": "PJ30N5WoF4c",
+        "title": "💥 DANGDUT KOPLO TERBARU Paling Nagih! VIRAL TIKTOK Bikin Mood Naik",
+        "channel": "SAKADARNA",
+        "date": "2027-01-01T23:30:07Z"
+      },
+      {
+        "id": "MI8TZuNxJkc",
+        "title": "SIMPATIK MUSIC TERBARU 2026 | MUTIARA - SALAH APA | FULL ALBUM DANGDUT KOPLO TERBARU",
+        "channel": "Sahabat Dangdut",
+        "date": "2027-01-01T23:30:22Z"
+      },
+      {
+        "id": "aUdm9z-3tec",
+        "title": "DANGDUT KOPLO TERBARU 2026 - SALAH APA, MUTIARA, SIAPA DIHATIMU - AJENG FEBRIA FULL ALBUM?",
+        "channel": "API DANGDUT",
+        "date": "2027-01-01T23:15:04Z"
+      },
+      {
+        "id": "DLVvxqTMkMg",
+        "title": "OM ADELLA FULL ALBUM 2026 | DIBALIK PENANTIAN - TABAH - SESAL | DANGDUT KOPLO TERBARU",
+        "channel": "KokopAn Dangdut",
+        "date": "2027-01-01T23:00:24Z"
+      },
+      {
+        "id": "ucaOlZcboj4",
+        "title": "Shepin Misa Los Dol #dangdut #dj #dangdutkoplo",
+        "channel": "Irama Jawara",
+        "date": "2027-01-01T23:00:39Z"
+      },
+      {
+        "id": "q6Y5JQc78GA",
+        "title": "DANGDUTB KOPLO TERBARU 2026 - SALAH APA YANG TAK KU MAAFKAN, HELIKOPTER - AJENG FEBR4IA FULL ALBUM",
+        "channel": "NAUMY MUSIK",
+        "date": "2027-01-01T23:00:37Z"
+      },
+      {
+        "id": "GBDbOvq1QBo",
+        "title": "DANGDUT KOPLO TERBARU 2026 - MUTIARA, SALAH APA, SIAPA DIHATIMU - FULL ALBUM AJENG FEBRIA TERBARU",
+        "channel": "Koplakan Koplo 99",
+        "date": "2027-01-01T23:00:17Z"
+      },
+      {
+        "id": "kcoqGVaxBao",
+        "title": "DANGDUT KOPLO TERBARU 2027 - SALAH APA, DIRANTAI DIGELANGI RINDU - FULL ALBUM TERBARU AJENG FEBRIA",
+        "channel": "koplovibee",
+        "date": "2027-01-01T23:00:27Z"
+      },
+      {
+        "id": "vaFkoOXkO_c",
+        "title": "The Best Ajeng Febria Viral! MUTIARA - PERCERAIN LARA || FULL ALBUM DANGDUT KOPLO ON TRENDING",
+        "channel": "VIBES KENDANG",
+        "date": "2027-01-01T23:00:06Z"
+      },
+      {
+        "id": "XtLhDT1Nnpw",
+        "title": "FULL ALBUM TERBARU - AJENG FEBRIA - SALAH APA - GORESAN LUKA - DANGDUT KOPLO VIRAL",
+        "channel": "TOKO AMBYAR",
+        "date": "2027-01-01T23:00:09Z"
+      },
+      {
+        "id": "TeUNy6SSc4E",
+        "title": "DANGDUT KOPLO VIRAL TIKTOK - MUTMUTARA - SALAH APA, SIAPA DIHATIMU - FULL ALBUM AJENG FEBRIA TERBARU",
+        "channel": "PERDANA MUSIKU",
+        "date": "2027-01-01T23:00:02Z"
+      },
+      {
+        "id": "cIiC0bnEQeY",
+        "title": "FULL ALBUM AJENG FEBRIA - MUTIARA -  SLAAH APA - GORESAN LUKA | DANGDUT KOPLO TERBARU",
+        "channel": "MIX KOPLO",
+        "date": "2027-01-01T23:00:05Z"
+      },
+      {
+        "id": "5kRBAF-86cw",
+        "title": "DANGDUT KOPLO TERBARU 2026 - MUTIARA, SALAH APA, SIAPA DIHATIMU - FULL ALBUM AJENG FEBRIA TERBARU",
+        "channel": "KOCAK DANGDUT",
+        "date": "2027-01-01T23:00:08Z"
+      },
+      {
+        "id": "hvtpyso_xwY",
+        "title": "DINI KURNIA - ANCUR LEBUR, GERAJAGAN - FULL ALBUM DANGDUT KOPLO BANYUWANGI TERBARU 2027 VIRAL",
+        "channel": "OSING BLEDOS",
+        "date": "2027-01-01T23:00:16Z"
+      },
+      {
+        "id": "mIBCaCFrPOE",
+        "title": "AJENG FEBRIA - MUTIARA - SALAH APA - GORESAN LUKA ||  FULL ALBUM DANGDUT KOPLO TERBARU - VIRAL!",
+        "channel": "MUSIK JAMAAH",
+        "date": "2027-01-01T23:00:29Z"
       }
     ],
     "Campursari": [
+      {
+        "id": "ksEXH5B-Z2s",
+        "title": "CAMPURSARI COKEK SRAGENAN TERBARU | Full Album Lagu Jawa Paling Enak",
+        "channel": "Gr3 Studio",
+        "date": "2027-01-02T05:13:12Z"
+      },
+      {
+        "id": "LISqHccznw4",
+        "title": "KOPLO JAWA NONSTOP TERBARU | Campursari Sragenan Paling Enak",
+        "channel": "Ken Nyal",
+        "date": "2027-01-02T04:59:30Z"
+      },
+      {
+        "id": "Vu90SIvknRg",
+        "title": "CAMPURSARI SRAGENAN KOPLO PALING GAYENG | Full Album Terbaru Nonstop",
+        "channel": "VANTHRA",
+        "date": "2027-01-02T04:47:38Z"
+      },
+      {
+        "id": "nUmL-l_4zbU",
+        "title": "TRESNO ILANG - Campursari Jawa Terbaru 2027 | Lagu Galau Paling Sedih Bikin Nangis",
+        "channel": "Rasa Record",
+        "date": "2027-01-02T04:40:26Z"
+      },
+      {
+        "id": "AnYm1VrKiHQ",
+        "title": "NGOPI PINGGIR MBALONG KALI ☕ | Campursari Modern Lagu Jawa Terbaru 2027 | Puenak Poolll Josss Jiss 🔥",
+        "channel": "Abijaya Ai Music",
+        "date": "2027-01-02T04:35:57Z"
+      },
+      {
+        "id": "iLZEZ91G6GM",
+        "title": "CAMPURSARI KOPLO FULL BASS | ALBUM PALING BAYAK DI CARI ",
+        "channel": "Yt Javanese Music",
+        "date": "2027-01-02T04:25:06Z"
+      },
+      {
+        "id": "imGGCvtNbYY",
+        "title": "ledek ayu suaranemerdu #tayub  #campursari",
+        "channel": "LIPUTAN TAYUB",
+        "date": "2027-01-02T04:00:16Z"
+      },
+      {
+        "id": "-Q5rxo7iktM",
+        "title": "SALAM KANGEN ❤️ Lagu Jawa Campursari Modern Terbaru 2027 | Puenak Poll Joss Jiiss 🔥 Music Suno AI",
+        "channel": "PUTRA WILIS JAYA CHANNEL",
+        "date": "2027-01-02T03:56:49Z"
+      },
+      {
+        "id": "lvZsltoJH0w",
+        "title": "CAMPURSARI SRAGENAN KOPLO TERBARU | LAGU JAWA LAWAS PALING POPULER SEPANJANG MASA",
+        "channel": "New CAMPURSARI_ID",
+        "date": "2027-01-02T02:30:21Z"
+      },
+      {
+        "id": "F7kn2yObK-0",
+        "title": "CAPING GUNUNG / JOKO MLARAT / TONDO MOTO - SRAGENAN KOPLO CAMPURSARI RAMPAK KENDANG TERBARU BAS GLER",
+        "channel": "Zarmina Music Campursari ",
+        "date": "2027-01-02T02:15:04Z"
+      },
+      {
+        "id": "5UwzbFbhYv8",
+        "title": "🎶 KOLEKSI LAGU CAMPURSARI KOPLO PALING BANYAK DICARI || FULL ALBUM TERBARU BASS GLERR ",
+        "channel": "Adreena Music Campursari",
+        "date": "2027-01-02T02:00:11Z"
+      },
+      {
+        "id": "lmuvTcBcAm4",
+        "title": "CAMPURSARI SRAGENAN KOPLO FULL BASS | ALBUM CAMPURSARI TERBARU",
+        "channel": "Yt Javanese Music",
+        "date": "2027-01-02T01:25:15Z"
+      },
+      {
+        "id": "8b1-JmhbYRs",
+        "title": "Campursari Sragenan Koplo Gayeng Full Bass Pagi Ceria #Shorts",
+        "channel": "48S Studio",
+        "date": "2027-01-02T01:10:30Z"
+      },
+      {
+        "id": "w_d35q5DvgA",
+        "title": "Campursari Lawas Full Bass Lagu Jawa Koplo Terbaru Pagi Ini #Shorts",
+        "channel": "Dee Suasil",
+        "date": "2027-01-02T01:03:33Z"
+      },
+      {
+        "id": "v4YnsjOEuRI",
+        "title": "Campursari Sragenan Koplo Terpopuler Cokek Terbaru Pagi Ini #Shorts",
+        "channel": "Rag Putr",
+        "date": "2027-01-02T00:24:14Z"
+      },
+      {
+        "id": "wDauopPdod0",
+        "title": "Campursari Sragenan Koplo Full Album Terbaru Paling Gayeng #Shorts",
+        "channel": "Si Manis",
+        "date": "2027-01-02T00:06:05Z"
+      },
+      {
+        "id": "53hu30DQ6sg",
+        "title": "Wis Cilik Lambene Meleset 🤣 #uncek #ekaugetuget #campursari",
+        "channel": "PESONA CAMPURSARI OFFICIAL",
+        "date": "2027-01-02T00:00:00Z"
+      },
+      {
+        "id": "MOJ6OFV0C1A",
+        "title": "LAGU JAWA TERBARU 2027 - SAFIRA INEMA FULL ALBUM SEKAR ARUM X SARINING KARTIKA X PUNDHUTNA REMBULAN",
+        "channel": "Jowotrend",
+        "date": "2027-01-02T00:00:27Z"
+      },
+      {
+        "id": "V9zwGEbG9Lg",
+        "title": "ALBUM SILVY KUMALASARI TERBARU 2027 - HELIKOPTER TURUN - NEGORO ANGIN - TRESNO CAMPURSARI AMBYAR",
+        "channel": "TRESNO CAMPURSARI",
+        "date": "2027-01-01T23:30:12Z"
+      },
+      {
+        "id": "4P5ad-QfuyM",
+        "title": "CAMPURSARI PILIHAN TERBAIK 🔥 LAMIS (Rina Aditama, Lala Atila) | Campursari Sragenan Full Nonstop",
+        "channel": "Dusty Route",
+        "date": "2027-01-01T23:00:21Z"
+      },
+      {
+        "id": "OXnXoeYiKRY",
+        "title": "PRAU LAYAR - LEWUNG - NYIDAM SARI - RINA ADITAMA - CAMPURSARI JAWA POPULER TERBARU 2027",
+        "channel": "Dangdut Apik",
+        "date": "2027-01-01T23:00:19Z"
+      },
+      {
+        "id": "5ymAxceINYY",
+        "title": "CAMPURSARI PILIHAN TERBAIK 🔥 Campursari Sragenan Full Nonstop (Rina Aditama, Lala Atila) LAMIS",
+        "channel": "Bornean Peatland",
+        "date": "2027-01-01T23:00:18Z"
+      },
+      {
+        "id": "lB1E-xeMomw",
+        "title": "Album Silvy Kumalasari - HELIKOPTER TURUN - WUYUNG - DAHLIA - Campursari Jawa Terbaru 2027",
+        "channel": "CAMPURSARI KITA",
+        "date": "2027-01-01T23:00:03Z"
+      },
+      {
+        "id": "lCE5VLbX1Aw",
+        "title": "CAMPURSARI TERBARU 2026 | SILVY KUMALASARI NDORO AYU Lilakne Lungamu",
+        "channel": "Dangdutin Aja",
+        "date": "2027-01-01T23:00:26Z"
+      },
+      {
+        "id": "IFkCJckskQk",
+        "title": "Silvy Kumalasari Full Album Terbaru - Kartika Chandra - Ndoro Ayu - Dahlia #trending #terbaru",
+        "channel": "Raungan Musik",
+        "date": "2027-01-01T22:00:23Z"
+      },
       {
         "id": "oIViUrx1F40",
         "title": "🎵 Naliko Kowe Kelingan 🎶 Genre: Campursari Jawa – Romantis, Melankolis &amp; Nostalgia",
@@ -1101,34 +1251,16 @@
         "date": "2027-01-01T14:48:29Z"
       },
       {
-        "id": "6HkzpERAB1w",
-        "title": "🔥 ALBUM TERBARU 2027 DJ JAWA KOPLO CAMPURSARI – ENAK BANGET! FULL BASS | 10 Lagu Jawa Viral ",
-        "channel": "Wong Jowo Dj",
-        "date": "2027-01-01T13:26:59Z"
-      },
-      {
-        "id": "3MpRMvMVQwk",
-        "title": "UNTUK MENEMANI ISTIRAHAT | Campursari Koplo Nonstop Kendang Gayeng Tanpa Henti",
-        "channel": "Pepo Music 🎵",
-        "date": "2027-01-01T12:19:02Z"
-      },
-      {
-        "id": "G_HwvnR8z5g",
-        "title": "SHOLAWAT DANGDUT KEBERKAHAN TERBARU 2027 | CAMPURSARI KOPLO JAIPONG PENYEJUK HATI BASS ADEM SEJUK",
-        "channel": "RIZVI ENTERTAINMENT",
-        "date": "2027-01-01T12:11:54Z"
+        "id": "zfv0GCSHqG4",
+        "title": "DANGDUT SHOLAWAT CAMPURSARI 2027 TERBARU ❤️ Merdu Bikin Adem Hati | Full Album Sholawat Pilihan",
+        "channel": "Kaka Tertua",
+        "date": "2027-01-01T12:35:24Z"
       },
       {
         "id": "my4jAIWQZWk",
         "title": "KAPILUT CAMPURSARI SRAGENAN #shorts #campursariterbaru #koplocampursari",
         "channel": "Pesona Music Jawi",
         "date": "2027-01-01T12:05:32Z"
-      },
-      {
-        "id": "-MYGRSj-D04",
-        "title": "JANJIMU NING LAMBEMU | Campursari Modern Terbaru - JavaInese",
-        "channel": "Javainese",
-        "date": "2027-01-01T12:00:39Z"
       },
       {
         "id": "Bc-48CvzE_0",
@@ -1141,141 +1273,111 @@
         "title": "kangeni ati FULL SRAGENAN CAMPURSARI CENGKIR GADING",
         "channel": "Cerah Shooting Jakarta",
         "date": "2027-01-01T12:00:18Z"
-      },
-      {
-        "id": "LAnAN3G6c3A",
-        "title": "NIKEN SALINDRY DI PANTAU MAS LINDRA SAAT PENTAS TERBARU",
-        "channel": "BUDAYA JAWA LESTARI",
-        "date": "2027-01-01T11:00:39Z"
-      },
-      {
-        "id": "qT_2YjnCx8w",
-        "title": "ALBUM CAMPURSARI JAWA TERBARU 2027 🎶 AUDIO JERNIH &amp; BASS MANTAP - GANYENG POOL Kanggo Konco Ngopi ☕",
-        "channel": "MDX Music",
-        "date": "2027-01-01T10:03:44Z"
-      },
-      {
-        "id": "5PucSmq4FQ4",
-        "title": "CAMPURSARI KOPLO TERBARU 2026 | Kumpulan Lagu Sragenan Full Album",
-        "channel": "Feygo Sun",
-        "date": "2027-01-01T09:52:39Z"
-      },
-      {
-        "id": "1EZEIi_FQZE",
-        "title": "Cokek Sragenan Koplo Terbaru Kumpulan Lagu Jawa Full Bass #Shorts",
-        "channel": "Gr3 Studio",
-        "date": "2027-01-01T08:51:39Z"
-      },
-      {
-        "id": "FZQrZKV8ZWM",
-        "title": "Campursari Koplo Sragenan Terbaru Kendang Gayeng Tanpa Henti #Shorts",
-        "channel": "Opyd Day",
-        "date": "2027-01-01T08:26:22Z"
-      },
-      {
-        "id": "Xl5XLNoVwKE",
-        "title": "Campursari Koplo Lawas Full Bass Sragenan Terbaru Sore Ini #Shorts",
-        "channel": "SETIA R10",
-        "date": "2027-01-01T08:12:00Z"
-      },
-      {
-        "id": "fJ85I8zQodw",
-        "title": "Kumpulan Lagu Campursari Sragenan Koplo Terbaru Paling Gayeng #Shorts",
-        "channel": "Si Manis",
-        "date": "2027-01-01T08:10:05Z"
-      },
-      {
-        "id": "2clboFvAMiQ",
-        "title": "Campursari Terbaru 13 Tembang Jawa Pilihan Terbaik Full Album #Shorts",
-        "channel": "Mr Joe Kael",
-        "date": "2027-01-01T08:00:19Z"
-      },
-      {
-        "id": "tZ1ubkUoY7Y",
-        "title": "LAGU JAWA FULL ALBUM TERBARU | Campursari Koplo Paling Mantap",
-        "channel": "Pinoy Reggae Chill",
-        "date": "2027-01-01T07:52:00Z"
-      },
-      {
-        "id": "zQUSYe0uSd0",
-        "title": "𝘾𝘼𝙈𝙋𝙐𝙍𝙎𝘼𝙍𝙄 𝘿𝘼𝙉𝙂𝘿𝙐𝙏 𝙆𝙊𝙋𝙇𝙊 𝙏𝙀𝙍𝘽𝘼𝙍𝙐 𝙉𝙀𝙒 𝘼𝙍𝙄𝙎𝙏𝘼 𝙈𝙐𝙎𝙄𝘾 𝘽𝘼𝙉𝙅𝘼𝙍𝙉𝙀𝙂𝘼𝙍𝘼 || 𝙇𝙄𝙑𝙀 🔴 𝙆𝙀𝘿𝙐𝙉𝙂𝙍𝙀𝙅𝘼 - 𝘾𝙄𝙇𝘼𝘾𝘼𝙋",
-        "channel": "𝙉𝙚𝙬 𝘼𝙧𝙞𝙨𝙩𝙖 𝙈𝙪𝙨𝙞𝙘",
-        "date": "2027-01-01T07:48:04Z"
-      },
-      {
-        "id": "WLXHtmEhuIE",
-        "title": "BUAT JOGET SEBELUM MAKAN | Campursari Jawa Terpopuler Paling Dicari Warga",
-        "channel": "Juan Studio",
-        "date": "2027-01-01T07:26:47Z"
-      },
-      {
-        "id": "4lzG0IneRZk",
-        "title": "LAGU JAWA FULL ALBUM TERBARU | Campursari Koplo Paling Mantap",
-        "channel": "Naon Zund",
-        "date": "2027-01-01T07:23:49Z"
-      },
-      {
-        "id": "4vsiaF6dNZA",
-        "title": "CAMPURSARI KOPLO PALING DICARI | Sragenan Terbaru Full Bass Gler",
-        "channel": "SETIA R10",
-        "date": "2027-01-01T06:56:38Z"
-      },
-      {
-        "id": "o03FxYcWqC8",
-        "title": "Egomu - Nardi Kemprot | Lagu Jawa Ambyar Campursari Bikin Nyesek #Shorts",
-        "channel": "Nardi Kemprot",
-        "date": "2027-01-01T05:15:17Z"
-      },
-      {
-        "id": "_gZ3a7VhOng",
-        "title": "CAMPURSARI SRAGENAN KOPLO FULL ALBUM TERBARU 2027 PALING GAYENG ENAK DIDENGAR",
-        "channel": "NARENDRA MUSIK",
-        "date": "2027-01-01T05:00:37Z"
-      },
-      {
-        "id": "MRyHztbzmP0",
-        "title": "Campursari Sragenan Terbaru Bass Glerr Mantap",
-        "channel": "Ruang Campursari",
-        "date": "2027-01-01T04:30:26Z"
-      },
-      {
-        "id": "S_Z9_gikGxI",
-        "title": "🔊 FULL BASS PALING MANTAP | CAMPURSARI SRAGENAN KOPLO TERBARU",
-        "channel": "Yt Javanese Music",
-        "date": "2027-01-01T04:30:25Z"
-      },
-      {
-        "id": "cVVrSIaPzgA",
-        "title": "KUMPULAN CAMPURSARI KOPLO TERBARU | Musik Jawa Paling Dicari",
-        "channel": "Dealer Beauty56",
-        "date": "2027-01-01T04:17:10Z"
-      },
-      {
-        "id": "2sIJpreT98U",
-        "title": "CAMPURSARI KOPLO PALING DICARI | Sragenan Terbaru Full Bass Gler",
-        "channel": "Jughy Koha",
-        "date": "2027-01-01T04:05:19Z"
-      },
-      {
-        "id": "qMxDFDRhzKw",
-        "title": "Full Tayub Terbaru 2026 - Gareng Tralala - Gubuk Asmoro - Caping Gunung | Campursari New Cahyo Mudho",
-        "channel": "Cahyo Mudho Official",
-        "date": "2027-01-01T04:00:24Z"
-      },
-      {
-        "id": "UMuc6cpm0Us",
-        "title": "NOSTALGIA TEMBANG JAWA NOSTALGIA‼️ Kumpulan lagu Campursari terbaru 2027",
-        "channel": "ByX Music",
-        "date": "2027-01-01T03:46:29Z"
-      },
-      {
-        "id": "72qSjdTsMxQ",
-        "title": "LAGU CAMPURSARI SRAGENAN TERBARU | Sekali Putar Langsung Ikut Goyang",
-        "channel": "Wesi Qun",
-        "date": "2027-01-01T03:44:54Z"
       }
     ],
     "Reog": [
+      {
+        "id": "qLBpKM4KS8I",
+        "title": "ternyata barongan reog Ponorogo sangat berat #reogponorogo",
+        "channel": "KARSITO  PUNAKAWAN ",
+        "date": "2027-01-02T07:17:24Z"
+      },
+      {
+        "id": "RUKhN1wkKY0",
+        "title": "reog ponorogo #reog #reogponorogo #singombalelo#shorts",
+        "channel": "ROMIO",
+        "date": "2027-01-02T07:03:32Z"
+      },
+      {
+        "id": "G-hsECm9jwI",
+        "title": "reog ponorogo",
+        "channel": "Reog Budaya",
+        "date": "2027-01-02T06:33:04Z"
+      },
+      {
+        "id": "tVfSuyalCs0",
+        "title": "REOG PONOROGO",
+        "channel": "PesonaBujangGanong",
+        "date": "2027-01-02T04:49:54Z"
+      },
+      {
+        "id": "HuWSO-QBDmU",
+        "title": "reog ponorogo,warisan yang terancam ??!#reog #reogponorogo  #sejarah #zonakepo",
+        "channel": "ZonaKepo",
+        "date": "2027-01-02T04:49:30Z"
+      },
+      {
+        "id": "lF58In-KifY",
+        "title": "kesenian tradisional reog Ponorogo #reogponorogo",
+        "channel": "KARSITO  PUNAKAWAN ",
+        "date": "2027-01-02T04:05:49Z"
+      },
+      {
+        "id": "BavzPrFsUQA",
+        "title": "NAURA Ikut Naik Reog Juga Guys! Gak Takut Wezt Berani! 😍🔥#NauraSHGN #drumband #ReogPonorogo #dance",
+        "channel": "Naura Mayoret Cilik SHGN💃🔥",
+        "date": "2027-01-02T04:00:14Z"
+      },
+      {
+        "id": "YOZl8jp91t0",
+        "title": "Barongan Reog Ponorogo terbesar",
+        "channel": "Ringkasan Berita",
+        "date": "2027-01-02T03:00:11Z"
+      },
+      {
+        "id": "cv3XyIYgOY4",
+        "title": "reog ponorogo? #animasi",
+        "channel": "LEVI NGNTUK",
+        "date": "2027-01-02T02:01:14Z"
+      },
+      {
+        "id": "wQ_-sDx2ejY",
+        "title": "Aksi kayang barongan kuat Reog Ponorogo",
+        "channel": "Komando Latihan Pertempuran",
+        "date": "2027-01-02T02:00:28Z"
+      },
+      {
+        "id": "XKQmKeEOHoM",
+        "title": "REOG PONOROGO",
+        "channel": "PesonaKendangReog",
+        "date": "2027-01-02T01:25:59Z"
+      },
+      {
+        "id": "ACynFVFUTiU",
+        "title": "#panjak #reogponorogo #parade #baronganblora #singosaribudoyo",
+        "channel": "Singo Sari Budoyo Official",
+        "date": "2027-01-02T01:20:38Z"
+      },
+      {
+        "id": "ANQLcxfJCVU",
+        "title": "REOG PONOROGO",
+        "channel": "PesonaBujangGanong",
+        "date": "2027-01-02T01:14:40Z"
+      },
+      {
+        "id": "ScgtKz7eFng",
+        "title": "Barongan terbesar Reog Ponorogo",
+        "channel": "Love Id",
+        "date": "2027-01-02T01:00:21Z"
+      },
+      {
+        "id": "KQAeBaM6AQA",
+        "title": "Legenda Reog Ponorogo: Topeng Raksasa dan Merak Indah 🦚 #shorts",
+        "channel": "DongengKilad",
+        "date": "2027-01-02T00:30:27Z"
+      },
+      {
+        "id": "h0vY3POQ5AU",
+        "title": "Keindahan Barongan Reog Ponorogo",
+        "channel": "JOSS CHANNEL",
+        "date": "2027-01-02T00:00:25Z"
+      },
+      {
+        "id": "x5qRr0DxPDw",
+        "title": "Jathil joss jiss Reog Ponorogo",
+        "channel": "Pebri Ponorogo",
+        "date": "2027-01-01T23:00:24Z"
+      },
       {
         "id": "jDdq2AMlr9E",
         "title": "Topeng raksasa Reog ditahan pakai gigi! Sanggup? #ReogPonorogo #BudayaIndonesia #faktaunik",
@@ -1289,18 +1391,6 @@
         "date": "2027-01-01T14:53:34Z"
       },
       {
-        "id": "UWxDYGeE-8M",
-        "title": "REOG PONOROGO TAMAN PULE SAWAHAN MADIUN 01 JANUARI 2027",
-        "channel": "BAGAS FIRMANSYAH JARANAN DAN REOG ",
-        "date": "2027-01-01T14:34:08Z"
-      },
-      {
-        "id": "0bLUu-6i5Sw",
-        "title": "BUJANG GANONG REOG PONOROGO TAMAN PULE SAWAHAN MADIUN 01 JANUARI 2027",
-        "channel": "BAGAS FIRMANSYAH JARANAN DAN REOG ",
-        "date": "2027-01-01T14:33:59Z"
-      },
-      {
         "id": "zo58n8xyZ0A",
         "title": "BUJANG GANONG REOG PONOROGO TAMAN PULE SAWAHAN MADIUN 01 JANUARI 2027",
         "channel": "BAGAS FIRMANSYAH JARANAN DAN REOG ",
@@ -1311,12 +1401,6 @@
         "title": "BUJANG GANONG REOG PONOROGO TAMAN PULE SAWAHAN MADIUN 01 JANUARI 2027",
         "channel": "BAGAS FIRMANSYAH JARANAN DAN REOG ",
         "date": "2027-01-01T14:27:15Z"
-      },
-      {
-        "id": "xYoCDzaSZ6I",
-        "title": "ISTIMEWA❗PAKEM OBYOG JATHIL CANTIK MULUS REOG PONOROGO BIKIN BAPER 😍 REVANDA NITTA NESHA",
-        "channel": "GALERI AYU GINUK",
-        "date": "2027-01-01T14:20:10Z"
       },
       {
         "id": "w0xcEcFITzk",
@@ -1337,96 +1421,6 @@
         "date": "2027-01-01T13:05:06Z"
       },
       {
-        "id": "Q7owdan_1wU",
-        "title": "DI TINGGAL PULANG AJA 😲‼️#barongan #lucu #viral #anak #anakanak #reogponorogo  #jaranan #bantengan",
-        "channel": "AYO BERMAIN",
-        "date": "2027-01-01T13:05:43Z"
-      },
-      {
-        "id": "UI-p9QxbdYE",
-        "title": "Asal usul reog Ponorogo #reogponorogo #fypシ",
-        "channel": "Albushiry Media",
-        "date": "2027-01-01T12:38:22Z"
-      },
-      {
-        "id": "aJmBXeq0HjQ",
-        "title": "solah tarian bujangganong geleng geleng kepala #bujangganong #reog #reogponorogo",
-        "channel": "Awin Mild",
-        "date": "2027-01-01T12:00:27Z"
-      },
-      {
-        "id": "89e4DxevVKw",
-        "title": "wow ada reog ponorogo gaes #reogponorogo",
-        "channel": "BARONGAN MBAK TARMI",
-        "date": "2027-01-01T11:10:57Z"
-      },
-      {
-        "id": "pACrieobCu0",
-        "title": "reog ponorogo",
-        "channel": "Reog Budaya",
-        "date": "2027-01-01T11:07:25Z"
-      },
-      {
-        "id": "l0RkGTE_8cE",
-        "title": "reog ponorogo",
-        "channel": "Reog Budaya",
-        "date": "2027-01-01T11:06:38Z"
-      },
-      {
-        "id": "LhZYAMfasjM",
-        "title": "Ganongan Mode Gajah Gajah An Yang Lagi Viral",
-        "channel": "ESEME JATHIL OFFICIAL",
-        "date": "2027-01-01T10:37:44Z"
-      },
-      {
-        "id": "g6uObrkf4Rc",
-        "title": "REOG PONOROGO",
-        "channel": "PesonaKendangReog",
-        "date": "2027-01-01T10:16:30Z"
-      },
-      {
-        "id": "2zNYHVqOIIY",
-        "title": "REOG PONOROGO",
-        "channel": "PesonaKendangReog",
-        "date": "2027-01-01T10:15:07Z"
-      },
-      {
-        "id": "292DTKHGx58",
-        "title": "Akhirnya bisa menyaksikan Reog Ponorogo secara langsung 🔥 luar biasa Budaya Warisan Asli INDONESIA",
-        "channel": "Mirah Nari ratih",
-        "date": "2027-01-01T10:01:19Z"
-      },
-      {
-        "id": "8ED2D6XolVQ",
-        "title": "SENDAL NYA KE BAWA TUH 😲‼️#barongan #lucu #viral #anak #anakanak #reogponorogo  #jaranan #bantengan",
-        "channel": "AYO BERMAIN",
-        "date": "2027-01-01T09:48:46Z"
-      },
-      {
-        "id": "2C8PJnQVSsw",
-        "title": "REOG PONOROGO",
-        "channel": "PesonaBujangGanong",
-        "date": "2027-01-01T09:48:16Z"
-      },
-      {
-        "id": "IRmQwS8eulc",
-        "title": "REOG PONOROGO",
-        "channel": "PesonaBujangGanong",
-        "date": "2027-01-01T09:49:11Z"
-      },
-      {
-        "id": "4imdk8w1OWw",
-        "title": "barongan ulah lucu #shortvideo #reogponorogo",
-        "channel": "wafi waduwa",
-        "date": "2027-01-01T09:30:08Z"
-      },
-      {
-        "id": "yGdqOWCirbA",
-        "title": "PERTUNJUKAN DI TAHUN BARU 2026-KE 2027 PERTUNJUKAN SENI REOG PONOROGO TANJUNG PINANG ",
-        "channel": "MASBOY CHANNEL ",
-        "date": "2027-01-01T06:39:30Z"
-      },
-      {
         "id": "VzYVmspx7MA",
         "title": "Spesial Malam Tahun Baru 2027‼️ Pagelaran Seni Reog Ponorogo Cokro Singo Wulung",
         "channel": "Wedus Digar",
@@ -1437,6 +1431,12 @@
         "title": "GEBYAR REOG PONOROGO TERBESAR SAMBUT TAHUN BARU 2027",
         "channel": "RUDY PRODUCTION",
         "date": "2027-01-01T02:40:51Z"
+      },
+      {
+        "id": "fEdT-u1ERxg",
+        "title": "PAKEM OBYOK TERBARU BERSAMA JATHILAN CANTIK REOG PONOROGO ",
+        "channel": "Discovery Jathilan",
+        "date": "2027-01-01T01:35:13Z"
       },
       {
         "id": "eK6xqHJtsv0",
@@ -1458,6 +1458,24 @@
       }
     ],
     "Jaranan": [
+      {
+        "id": "R18z3u-YxLM",
+        "title": "CEK SOUND KOPLO JARANAN TERBARU‼️ BASS GLERRR, SUARA JERNIH BIKIN NAGIH",
+        "channel": "Ruang Musik Official",
+        "date": "2027-01-02T05:34:32Z"
+      },
+      {
+        "id": "cVGM9QLZ32Y",
+        "title": "JARANAN BUTO VIRAL TERBARU TURONGGO JATI MANUNGGAL #shorts",
+        "channel": "Mafia Buto",
+        "date": "2027-01-02T00:24:02Z"
+      },
+      {
+        "id": "cW94wyXZUXg",
+        "title": "Jaranan Buto grandong heboh gelutan saling pecutan terbaru 2027.",
+        "channel": "B.JARANAN TV212",
+        "date": "2027-01-01T21:53:14Z"
+      },
       {
         "id": "LvOquztkiZE",
         "title": "EMANG DASAR | LAGU DJANDUT JARANAN TERBARU TRANGGOLO SAKTI MUDHO ‼️GAYENG PRO AUDIO ",
@@ -1507,12 +1525,6 @@
         "date": "2027-01-01T05:20:02Z"
       },
       {
-        "id": "riaJ61ygMtg",
-        "title": "SPECIAL TAHUN BARU 2027‼️JARANAN BUTO SETYO PUTRO KENCONO live Sampoerna Sumberberas",
-        "channel": "Curah Krakal Tv",
-        "date": "2027-01-01T05:00:08Z"
-      },
-      {
         "id": "AF0Sxsl8S7M",
         "title": "naga tanah #barongan #jaranan",
         "channel": "CAP CUP",
@@ -1541,6 +1553,12 @@
         "title": "Monggo poro sedulur BJ #jaranan #barongan #viral",
         "channel": "CAP CUP",
         "date": "2027-01-01T04:14:02Z"
+      },
+      {
+        "id": "Hn7AM5bjzvc",
+        "title": "Rampokan Jaranan Jowo TURONGGO ULUNG 49 Di Markas Garu Langit Boyolangu",
+        "channel": "Ada Music",
+        "date": "2027-01-01T03:13:03Z"
       },
       {
         "id": "70xdU2ImvyI",
@@ -1579,6 +1597,12 @@
         "date": "2026-12-31T13:09:50Z"
       },
       {
+        "id": "S8AI0iVLPlY",
+        "title": "TETEK MELEK NDADI JARANAN TURONGGO MULYO LIVE TANJUNGSARI GLUNDENGAN JEMBER TERBARU 2026",
+        "channel": "WD OFFICIAL",
+        "date": "2026-12-31T13:03:19Z"
+      },
+      {
         "id": "SLuP1uz2aoI",
         "title": "Quotes jaranan terbaru cocok buat sw👺 #jaranan #editorjaranan #literasijaranan #quotesjaranan",
         "channel": "Kliwon Official",
@@ -1597,6 +1621,12 @@
         "date": "2026-12-31T11:45:14Z"
       },
       {
+        "id": "33RNv3TGqLo",
+        "title": "D&#39;PURPLE JARANAN DEK DINA FULL GOYANG DAMAI SINGO KENCONO TERBARU LIVE KEBONHARJO 31/12/26",
+        "channel": "Budaya Seni",
+        "date": "2026-12-31T10:49:50Z"
+      },
+      {
         "id": "qpnKzvtr3Rg",
         "title": "AUTO GOYANG‼️ Cek Sound Koplo Jaranan Paling Asyik",
         "channel": "Ruang Musik Official",
@@ -1607,39 +1637,15 @@
         "title": "AYU 2 (AYUMU) #shorts  #budaya #duet #budayaindonesia #cover #budayajawa #lagujawa #jaranan #2026",
         "channel": "Ki Bekti Rengga Utama",
         "date": "2026-12-31T06:39:23Z"
-      },
-      {
-        "id": "0Eqiby0XxXw",
-        "title": "KEWAN ALAS TERBARU FULL - Jaranan ROGO SAMBOYO PUTRO | Kanyoran Semen Kediri",
-        "channel": "RSP OFFICIAL",
-        "date": "2026-12-31T06:15:46Z"
-      },
-      {
-        "id": "PQ--Y6MYOwU",
-        "title": "NDORO AYU !! LAGU DJANDUT JARANAN TERBARU ROGO SAMBOYO PUTRO",
-        "channel": "RADJA MUSIK ",
-        "date": "2026-12-31T06:00:18Z"
-      },
-      {
-        "id": "bGRnHY2l0fk",
-        "title": "JARANAN LAMPUNG TERBARU 2026: FULL JATHILAN CEWEK JARANAN PEGON &quot;SIDO RUKUN&quot; LIVE LAMER PURBOLINGGO",
-        "channel": "JARANAN LAMPUNG",
-        "date": "2026-12-31T04:19:55Z"
-      },
-      {
-        "id": "udezVI3QTFs",
-        "title": "TRESNO SUKOMORO - CEK SOUND JARANAN SINTEN REMEN - voc gea ayu",
-        "channel": "CAKRA BUDAYA RECORD",
-        "date": "2026-12-31T04:00:06Z"
-      },
-      {
-        "id": "6Ft8Siz3cD0",
-        "title": "Quotes jaranan terbaru cocok buat sw #jaranan #editorjaranan #literasijaranan #quotesjaranan",
-        "channel": "Kliwon Official",
-        "date": "2026-12-30T13:00:21Z"
       }
     ],
     "Jaran Kencak": [
+      {
+        "id": "wlTxmhJSHl4",
+        "title": "TEMANGAN - KUDA KENCAK - SINAR BUDAYA - RANUGEDANG BINTARO - P. RENDRA #rendyshoting",
+        "channel": "RENDY STUDIO 2",
+        "date": "2027-01-02T05:13:38Z"
+      },
       {
         "id": "UPL1CQPkN-g",
         "title": "KUDA MASUK FULL DJ - KUDA KENCAK - SINAR BUDAYA - RANUGEDANG BINTARO - P. RENDRA #rendyshoting",
@@ -1671,10 +1677,10 @@
         "date": "2026-12-30T05:00:35Z"
       },
       {
-        "id": "_rISy3EPGfQ",
-        "title": "JELEN NGARAK - KUDA KENCAK - SINAR BUDAYA - RANUGEDANG BINTARO - P. RENDRA #rendyshoting",
-        "channel": "RENDY STUDIO 2",
-        "date": "2026-12-29T04:59:13Z"
+        "id": "RYZ9wQzyrOU",
+        "title": "KEMBAR - KUDA KENCAK SINAR REMAJA - LIVE LIPRAK - BPK. DARYONO #sinarremajaterbaru",
+        "channel": "SINAR REMAJA",
+        "date": "2026-12-28T05:00:18Z"
       },
       {
         "id": "UWB4sY4o_xI",
@@ -1755,6 +1761,12 @@
         "date": "2026-12-13T00:12:07Z"
       },
       {
+        "id": "60VnuAVc7Dc",
+        "title": "Kuda Kencak ANDIKA JAYA Live Maron Kediaman Aba Sukir Part 1 #rendystudio",
+        "channel": "R_Studio",
+        "date": "2026-12-10T04:48:21Z"
+      },
+      {
         "id": "vMgMxK-jRNs",
         "title": "💕Tradisi kuda kencak masuk masuk rumah💕 #jarankencak",
         "channel": "Clara Salshabilla",
@@ -1807,21 +1819,51 @@
         "title": "Tuan Rumahnya Nompak Jaran Kencak 😍",
         "channel": "Edi Suaidi Channel",
         "date": "2026-11-05T12:13:39Z"
-      },
-      {
-        "id": "sm4pqYDZF5Y",
-        "title": "➡️Full Temangan Kuda Kencak Sinar Budaya | Hajat Arifin Sofi Menyono | Pelangi Production",
-        "channel": "Java Official Art",
-        "date": "2026-11-04T12:00:11Z"
-      },
-      {
-        "id": "n0Sew4x3GOg",
-        "title": "➡️ Temangan Malam Kuda Kencak Sinar Budaya | Dita Hasim Production | Hajat Supo Supri Ds. Jabun",
-        "channel": "JAVA PROBOLINGGO",
-        "date": "2026-10-29T11:30:31Z"
       }
     ],
     "Tayub": [
+      {
+        "id": "imGGCvtNbYY",
+        "title": "ledek ayu suaranemerdu #tayub  #campursari",
+        "channel": "LIPUTAN TAYUB",
+        "date": "2027-01-02T04:00:16Z"
+      },
+      {
+        "id": "tsGaTREVeQQ",
+        "title": "Tayub Glerrr... Tresno Suci Terbaru 2027 Audio Jernih Cocok Untuk Cek Sound",
+        "channel": "Wj official",
+        "date": "2027-01-02T03:30:02Z"
+      },
+      {
+        "id": "cwhMm_TSagE",
+        "title": "Tayub Tuban Terbaru SESIDEMAN - WOLU WOLU IROMO ",
+        "channel": "Mas Hendra Bojonegoro",
+        "date": "2027-01-02T02:08:32Z"
+      },
+      {
+        "id": "6h-2_Rcu61I",
+        "title": "Tayub Tuban Terbaru KEPILUT - MUTIARA ",
+        "channel": "Mas Hendra Bojonegoro",
+        "date": "2027-01-02T02:09:02Z"
+      },
+      {
+        "id": "tJ-TELSKlVQ",
+        "title": "LIVE FULL TAYUB RAHAYU NGREMBOKO 2027 🔥 COCOK UNTUK TEMAN NGOPI &amp; SANTAI",
+        "channel": "KEIZHA MULTIMEDIA",
+        "date": "2027-01-02T00:04:07Z"
+      },
+      {
+        "id": "SgHlC9eWbiE",
+        "title": "🔴LIVE FULL TAYUB MARGO LARAS - FULL GENDING-GENDING JAWA YANG JOZZ",
+        "channel": "KEIZHA MULTIMEDIA",
+        "date": "2027-01-02T00:02:31Z"
+      },
+      {
+        "id": "FT06i6n_Kws",
+        "title": "TAYUB TRENGGALEK KUSUMO LARAS COCOK BUAT CEK SOUND SUARA JERNIH TERBARU 06 MEI 2024",
+        "channel": "HAN CHANNEL YOUTUBE 3794",
+        "date": "2027-01-01T21:39:10Z"
+      },
       {
         "id": "Db4pk3RTMD0",
         "title": "Tayub Tuban Terbaru PAMIT MULIH - JULA JULI TEK ",
@@ -1925,48 +1967,6 @@
         "date": "2026-12-31T03:30:09Z"
       },
       {
-        "id": "SOy0HQ14Cqo",
-        "title": "Tayub Tuban Terbaru TOAK TUBAN - GUBUK ASMORO ",
-        "channel": "Mas Hendra Bojonegoro",
-        "date": "2026-12-31T03:09:23Z"
-      },
-      {
-        "id": "dafoKsH6x8o",
-        "title": "Tayub Tuban Terbaru GAMBIR SAWIT - MBALUN VARIASI NYI WANTIKAH NYI YAHYA ",
-        "channel": "Mas Hendra Bojonegoro",
-        "date": "2026-12-31T03:10:01Z"
-      },
-      {
-        "id": "2NWkeVuwHRg",
-        "title": "LIVE SENI TAYUB AGIL MANUNGGAL REKETEG HOGYA - HOGYA",
-        "channel": "TAJ HD PRO 2",
-        "date": "2026-12-30T19:43:05Z"
-      },
-      {
-        "id": "-oax98jn4wk",
-        "title": "LIVE LANGEN TAYUB KUSUMO LARAS  // GASTA PONOROGO",
-        "channel": "GASTA PONOROGO",
-        "date": "2026-12-30T14:12:20Z"
-      },
-      {
-        "id": "O41SbY_eFC8",
-        "title": "KOPI WENGI - KESAYANGAN TAYUB DEVANDA || PULUNG AGUNG AUDIO GLEER NAN",
-        "channel": "KIMMY FULL ALBUM TAYUB",
-        "date": "2026-12-30T13:57:44Z"
-      },
-      {
-        "id": "6P83l-Y7O4k",
-        "title": "KADUK RETNO - CINTA SEHIDUP SEMATI || TAYUB KINANTHI BUDAYA PUTRA DEWA AUDIO",
-        "channel": "TAYUB KIMMY MIDIO",
-        "date": "2026-12-30T13:58:12Z"
-      },
-      {
-        "id": "s-PcVnbl09M",
-        "title": "Tayub Tuban Terbaru PODANG KUNING - KANGENE ATI ",
-        "channel": "Mas Hendra Bojonegoro",
-        "date": "2026-12-30T13:04:29Z"
-      },
-      {
         "id": "QuNZk0SywiA",
         "title": "Tayub Trenggalek Tahun Baru 2027 Jelas Mantap Di Dengar Audio Nya Jernih Cocok Buat Cek Sound ",
         "channel": "Wiji official Vlog",
@@ -1979,22 +1979,22 @@
         "date": "2026-12-30T02:00:14Z"
       },
       {
-        "id": "8rMFC2ZDeJk",
-        "title": "LIVE LANGEN TAYUB SURYO LARAS  // GASTA PONOROGO",
-        "channel": "GASTA PONOROGO",
-        "date": "2026-12-28T22:19:30Z"
+        "id": "SOy0HQ14Cqo",
+        "title": "Tayub Tuban Terbaru TOAK TUBAN - GUBUK ASMORO ",
+        "channel": "Mas Hendra Bojonegoro",
+        "date": "2026-12-31T03:09:23Z"
       },
       {
-        "id": "usLxqPA7kzk",
-        "title": "🔴#LIVE TAYUB GIYANTINI CAKRA BUDAYA - WEDDING DANI &amp; DEWI - SOBO GEYER  -JK AUDIO - 28 DESEMBER 2026",
-        "channel": "bagong streaming",
-        "date": "2026-12-28T09:22:05Z"
+        "id": "dafoKsH6x8o",
+        "title": "Tayub Tuban Terbaru GAMBIR SAWIT - MBALUN VARIASI NYI WANTIKAH NYI YAHYA ",
+        "channel": "Mas Hendra Bojonegoro",
+        "date": "2026-12-31T03:10:01Z"
       },
       {
-        "id": "va09tPsOYjc",
-        "title": "Gending_tayub_srampat_-_gelang_kalung_•_srihuning_•_Podang_kuning_•_caping_gunung",
-        "channel": "Galeri Sumsel & Galeri Banyuwangi",
-        "date": "2026-12-30T12:13:26Z"
+        "id": "6P83l-Y7O4k",
+        "title": "KADUK RETNO - CINTA SEHIDUP SEMATI || TAYUB KINANTHI BUDAYA PUTRA DEWA AUDIO",
+        "channel": "TAYUB KIMMY MIDIO",
+        "date": "2026-12-30T13:58:12Z"
       },
       {
         "id": "0g1qu7eDtS0",
@@ -2017,10 +2017,16 @@
         "date": "2026-12-30T12:00:11Z"
       },
       {
-        "id": "AgGAbqwM_us",
-        "title": "Barongsai joget geleng-geleng",
-        "channel": "PapahAjih",
-        "date": "2026-12-24T05:24:55Z"
+        "id": "k9m14nLyCeY",
+        "title": "Atraksi barongsai",
+        "channel": "agan seru",
+        "date": "2026-12-29T14:13:13Z"
+      },
+      {
+        "id": "b1CMuXdIFJU",
+        "title": "Barongan Blora Terbaru HUT Kabupaten Blora",
+        "channel": "RAFA Blora",
+        "date": "2026-12-12T10:39:43Z"
       },
       {
         "id": "xQ2G1KdYpXg",
@@ -2107,12 +2113,6 @@
         "date": "2026-09-06T02:00:38Z"
       },
       {
-        "id": "0cxMXw0hoS4",
-        "title": "Salto barongsai singo raung cilik",
-        "channel": "SingoRaung Cilik",
-        "date": "2026-08-27T10:00:09Z"
-      },
-      {
         "id": "xfXxkYobTPo",
         "title": "penampakan terbaru barongsai kuno Xiong Shi Indonesia",
         "channel": "Andri Ariyanto",
@@ -2187,6 +2187,96 @@
     ],
     "Rampak Barong": [
       {
+        "id": "nvhnqocKbnc",
+        "title": "awas minggir rampak barong lawan caplokan rek siapa yg menang #fyp #rampak #barongan #feed #viral",
+        "channel": "Albarr Toys",
+        "date": "2027-01-02T07:28:22Z"
+      },
+      {
+        "id": "yu9JdGV35sc",
+        "title": "bocil menari rampak barong #jaranan #rampakbarong",
+        "channel": "KARSITO  PUNAKAWAN ",
+        "date": "2027-01-02T06:51:46Z"
+      },
+      {
+        "id": "8wHisvDIdDE",
+        "title": "Nunggu giliran rampak barong lama #jaranan #barongan #rampakbarong",
+        "channel": "EL ZIO REYGA ALTAZZA",
+        "date": "2027-01-02T06:13:46Z"
+      },
+      {
+        "id": "6fprH_mjbJw",
+        "title": "rampak barong jaranan",
+        "channel": "pemburu Mbekes",
+        "date": "2027-01-02T05:20:04Z"
+      },
+      {
+        "id": "scybDBOoaz4",
+        "title": "Full singo barong rampak di Manggungsari #barongan  #singobarong  ",
+        "channel": "Ainur Channel",
+        "date": "2027-01-02T05:10:27Z"
+      },
+      {
+        "id": "Qqd6EglXdqc",
+        "title": "rampak barong #ndadi #jaranan #jathilanyogyakarta #jathilan",
+        "channel": "Adighafar Channel",
+        "date": "2027-01-02T04:00:28Z"
+      },
+      {
+        "id": "QSPD7RE2VfI",
+        "title": "penampilan rampak barong paling Joss #rampakbarong #jaranan",
+        "channel": "KARSITO  PUNAKAWAN ",
+        "date": "2027-01-02T04:00:51Z"
+      },
+      {
+        "id": "SmdiyCVWl0Y",
+        "title": "TERPOPULER !! GEBYAR PERTUNJUKAN RAMPAK BARONGAN BLORA GEMBONG AJI JOYO LIVE NOYO GIMBAL",
+        "channel": "Puncak Seni",
+        "date": "2027-01-02T04:01:04Z"
+      },
+      {
+        "id": "mEiVBJg41Aw",
+        "title": "RAMPAK 4 SINGO BARONG FULL AKSI SEKAR BAWONO LIVE SIDOREJO GRINGSING",
+        "channel": "MBARONG ID",
+        "date": "2027-01-02T02:44:58Z"
+      },
+      {
+        "id": "z0DBTkCohik",
+        "title": "Budhalan barong panama budaya #solahbarongan #taribarong #rampakbarong",
+        "channel": "LAPAK BUDAYA",
+        "date": "2027-01-02T02:30:19Z"
+      },
+      {
+        "id": "lB90iiIUr6o",
+        "title": "Rampak barong #jaranan #barongan #rampakbarong",
+        "channel": "EL ZIO REYGA ALTAZZA",
+        "date": "2027-01-02T01:52:26Z"
+      },
+      {
+        "id": "gxpNWwlEqf0",
+        "title": "Rampak barong tampil semua hingga suasana menjadi ramai ",
+        "channel": "Jaranan Pringsewu",
+        "date": "2027-01-02T00:37:07Z"
+      },
+      {
+        "id": "KuY6WKYWceY",
+        "title": "Rampak singo barong #barongan #rampakbarong  #singobarong",
+        "channel": "Ainur Channel",
+        "date": "2027-01-02T00:32:26Z"
+      },
+      {
+        "id": "Uvxzcs20eqY",
+        "title": "SOLAH RAMPAK BARONG ADI UTOMO PEGO CS #short #shorts #jaranan #rampakbarong",
+        "channel": "RAFA CHANNEL KIDS",
+        "date": "2027-01-02T00:00:33Z"
+      },
+      {
+        "id": "C-I7qfaz8pA",
+        "title": "Rampak barong ,turonggo mulyo,lok kp nabang lampung",
+        "channel": "lestari official",
+        "date": "2027-01-02T00:00:02Z"
+      },
+      {
         "id": "aKHeeOM-auU",
         "title": "Rampak Barongan Jaranan MAYANGKORO ORIGINAL Live Gunung Butak Tarokan Kediri",
         "channel": "Nokson Mania",
@@ -2241,94 +2331,10 @@
         "date": "2027-01-01T11:03:56Z"
       },
       {
-        "id": "M__Hs0kDrWg",
-        "title": "Rampak Barong #putro_kusumo_mudo",
-        "channel": "Branda Seni",
-        "date": "2027-01-01T10:35:00Z"
-      },
-      {
         "id": "tpuqfJUlDo0",
         "title": "Rampak Barong Jaranan BINTORO CONDRO DEWO Di WTB Batam ",
         "channel": "DISCOVERY JOWO",
         "date": "2027-01-01T10:03:20Z"
-      },
-      {
-        "id": "AWVGNzSKu2U",
-        "title": "Rampak Barong Jaranan Putro Kusumo Mudo #LensaBudaya #Jaranan #KudaLumping  #JarananBatam ",
-        "channel": "LENSA BUDAYA",
-        "date": "2027-01-01T10:00:22Z"
-      },
-      {
-        "id": "1sq4jsYgNQI",
-        "title": "Rampak singo barong!! Suryo madyo laras",
-        "channel": "Rizky maulana",
-        "date": "2027-01-01T09:49:18Z"
-      },
-      {
-        "id": "lFZ9tfVUup4",
-        "title": "Barong Rampak Gumelar Krido Manggolo Tlogo - Dalangan Todanan, Festival Musik UMKM 2027",
-        "channel": "YOES ANDESTO ",
-        "date": "2027-01-01T08:19:48Z"
-      },
-      {
-        "id": "fXIbmxUDtqM",
-        "title": "Candu Weee 🤭 Alekserrr joget bareng mas rampak barong💃🔥 #drumband #mayoretcantik #marchingband #fyp",
-        "channel": "DRUMBAND SHGN REAL💃",
-        "date": "2027-01-01T07:00:37Z"
-      },
-      {
-        "id": "X0NuDF2uuDQ",
-        "title": "MENAKJUBKAN !! Pertunjukan Seni Barongan Blora Rampak Barong live Catak Full Saweran",
-        "channel": "Putra Mustika",
-        "date": "2027-01-01T03:00:09Z"
-      },
-      {
-        "id": "4dt4JLblmAE",
-        "title": "KENCONO NDUWE GAWE‼️RAMPAK SINGO BARONG NEW SINGO KENCONO LIVE DESA KEBONHARJO TAHUN 2026",
-        "channel": "Inara Keyla Family",
-        "date": "2027-01-01T02:09:11Z"
-      },
-      {
-        "id": "vPZhYH84Ajs",
-        "title": "RAMPAK SINGO BARONG SINGO KENCONO live Desa Kebonharjo Patebon Kendal ",
-        "channel": "STORY BARONGAN ",
-        "date": "2027-01-01T01:00:56Z"
-      },
-      {
-        "id": "5ygi3IiRl_s",
-        "title": "BEST MOMENTS #64 ‼️ RAMPAK BARONG KIRAB NGIRING ANAK SUNATAN SENI BARONG KUMARA KRIDA MUSTIKA ",
-        "channel": "KAMPUNG SAMIN",
-        "date": "2027-01-01T01:00:32Z"
-      },
-      {
-        "id": "oe7YYMdScSk",
-        "title": "Solah barongan malam hari #rampakbarong #solahbarongan",
-        "channel": "Bayekk999",
-        "date": "2026-12-31T17:36:07Z"
-      },
-      {
-        "id": "CdsMFWzDPu4",
-        "title": "Hampir 20 rampak barong hadir #jaranan #barongan #rampakbarong",
-        "channel": "EL ZIO REYGA ALTAZZA",
-        "date": "2026-12-31T15:32:42Z"
-      },
-      {
-        "id": "OLFucKVLabc",
-        "title": "Solah rampak barong #pembarongganteng #pembarong",
-        "channel": "Bayekk999",
-        "date": "2026-12-31T13:50:09Z"
-      },
-      {
-        "id": "A3inAovn61o",
-        "title": "Mendem Nya Ratu Mbekes.. Rampak Barong  Full Becekan. Satrio Aji budoyo||Jaranan Metro Lampung. ",
-        "channel": "Jaranan Metro Lampung",
-        "date": "2026-12-31T12:00:09Z"
-      },
-      {
-        "id": "8SiCY3Ia2rM",
-        "title": "Rampak barong seni jaranan Turonggo krido buono ",
-        "channel": "DAMAR WULAN CHANNEL ",
-        "date": "2026-12-31T11:24:48Z"
       },
       {
         "id": "U6A3eXVMYdY",
@@ -2349,22 +2355,16 @@
         "date": "2026-12-28T02:07:04Z"
       },
       {
-        "id": "o7YD7-2q8Nc",
-        "title": "Mencekam Penonton Onar‼️Diselimuti Hujan Rampak Barong ROGO SAMBOYO PUTRO Live Pehwetan Papar Kediri",
-        "channel": "JRN official",
-        "date": "2026-12-27T11:16:18Z"
+        "id": "KS09rwosSyM",
+        "title": "🔴 LIVE RAMPAK BARONG feat BOLO SETO | FULL NDADI BIKIN GEMPAR NGERING JOGONALAN KLATEN",
+        "channel": "PAKDE JELLY",
+        "date": "2026-12-26T22:38:22Z"
       },
       {
-        "id": "-TckkDm06c0",
-        "title": "tari rampak barong,,full gedek gedek jaranan Turonggo sakti",
-        "channel": "NAFISH OFFICIAL",
-        "date": "2026-12-31T11:18:44Z"
-      },
-      {
-        "id": "HRqtgh6GeC8",
-        "title": "Rampak Barongan Jaranan SATRIO ANOM BUDOYO Live Ringinanom Kota Kediri",
-        "channel": "AG CHANNEL",
-        "date": "2026-12-31T11:10:24Z"
+        "id": "M__Hs0kDrWg",
+        "title": "Rampak Barong #putro_kusumo_mudo",
+        "channel": "Branda Seni",
+        "date": "2027-01-01T10:35:00Z"
       }
     ],
     "Atraksi": [
@@ -2379,12 +2379,6 @@
         "title": "Atraksi Santa Claus dan Putri Duyung di Aquarium Indonesia Curi Perhatian Pengunjung",
         "channel": "MMDTV Channel",
         "date": "2026-12-26T03:16:45Z"
-      },
-      {
-        "id": "CRzrz8a6T3o",
-        "title": "JARAN KEPANG MENDem TERBARU 2026 | ATRAKSI PALING SERU!",
-        "channel": "Pemburu Sajen ",
-        "date": "2026-12-11T12:32:09Z"
       },
       {
         "id": "PqF3m6pSgvg",
@@ -2455,10 +2449,28 @@
     ],
     "Karnaval": [
       {
-        "id": "uPuPuolKqQk",
-        "title": "DJ FUNKOT MUTIARA KARNAVAL CEK SOUND KARNAVAL TERBARU VIRAL TIKTOK 2026",
-        "channel": "Full Remix Music",
-        "date": "2026-12-31T03:38:11Z"
+        "id": "T-NC8gpPcIE",
+        "title": "OGOH OGOH PALING SANGAR VIRAL‼️ KARNAVAL REDIN PURWOREJO VERSI TERBAIK FULL OGOH OGOH DAN MOBIL HIAS",
+        "channel": "Bang ron90",
+        "date": "2027-01-02T04:29:53Z"
+      },
+      {
+        "id": "X219IsXB1do",
+        "title": "DJ SITI FATIMAH YA ALLAH, FULL BASS VIRAL TERBARU, KARNAVAL SEBANIN SUMBERKATEMPA",
+        "channel": "BWS PRO AUDIO",
+        "date": "2027-01-02T01:00:36Z"
+      },
+      {
+        "id": "of9-Pbhw8QI",
+        "title": "TAHUN BARU AKU MALAH TURU  🔥 REGGAE ASIK🎧  PLAYLIST LAGU SANTAI REGGAE! @larasrimba",
+        "channel": "Laras rimba",
+        "date": "2026-12-31T19:40:57Z"
+      },
+      {
+        "id": "0FEA3XgBiis",
+        "title": "DJ MALAM TAHUN BARU || KAMI DARI SOUND SYSTEM INDONESIA || by r2 project official remix",
+        "channel": "R2 PROJECT OFFICIAL",
+        "date": "2026-12-31T04:41:32Z"
       },
       {
         "id": "Q087h3qDy3c",
@@ -2521,12 +2533,6 @@
         "date": "2026-12-21T21:50:49Z"
       },
       {
-        "id": "XdyQ-pVe-kk",
-        "title": "Baru Start Sound Demit Zulfais Langsung Ngamuk ,,Karnaval Ringinpitu Kediri ",
-        "channel": "ALI ID",
-        "date": "2026-12-19T10:26:25Z"
-      },
-      {
         "id": "rYJ6ln0Ki7Y",
         "title": "🔥 DJ HOREG ANDALAN BREWOG AUDIO 2026 🔥 VIRAL KARNAVAL FULL BASS TERBARU | BASS GLERRR!!",
         "channel": "KDN official",
@@ -2563,12 +2569,6 @@
         "date": "2026-11-22T09:05:26Z"
       },
       {
-        "id": "VRm8jeBbGzw",
-        "title": "woyy ada Brewog Audio pada minggir dulu lah #soundhoreg #brewogaudio #karnaval",
-        "channel": "Som Relaxing",
-        "date": "2026-11-21T23:15:18Z"
-      },
-      {
         "id": "tYuqoriECeE",
         "title": "DJ DICARI ONTY ONTY ‼️ SPESIAL PARTY KARNAVAL TERBARU 2026 • UCIL GANK FT MANDALA AUDIO - HSA MUSIC",
         "channel": "HSA MUSIC ",
@@ -2593,12 +2593,6 @@
         "date": "2026-10-26T22:51:42Z"
       },
       {
-        "id": "C1z3W4unWkU",
-        "title": "🔴LIVE START KARNAVAL BUDAYA DESA PANDANREJO KOTA BATU",
-        "channel": "Raden Werkudoro Channel",
-        "date": "2026-10-18T15:06:57Z"
-      },
-      {
         "id": "uQyMKwa7qeI",
         "title": "VIRAL KARNAVAL SATANIC DI JAWA?! BANGKITNYA PEMUJA SETAN DI INDONESIA? #OMMAMAT",
         "channel": "RJL 5 - Fajar Aditya",
@@ -2611,28 +2605,28 @@
         "date": "2026-09-15T18:52:22Z"
       },
       {
+        "id": "odkj-LP5EUE",
+        "title": "[FULL] Heboh Pesta Karnaval: Ritual Pemuja Setan? | Catatan Demokrasi tvOne",
+        "channel": "tvOneNews ",
+        "date": "2026-09-15T16:05:22Z"
+      },
+      {
+        "id": "C1z3W4unWkU",
+        "title": "🔴LIVE START KARNAVAL BUDAYA DESA PANDANREJO KOTA BATU",
+        "channel": "Raden Werkudoro Channel",
+        "date": "2026-10-18T15:06:57Z"
+      },
+      {
         "id": "I7VakX9QIIg",
         "title": "DJ TEH HIJAU TULUS X BARETTA DANCE BRAZIL X TEROMPET VIRAL TIKTOK YANG KALIAN CARI‼️BNW PROJECT",
         "channel": "BNW PROJECT",
         "date": "2026-10-17T09:32:47Z"
       },
       {
-        "id": "p9pdNt1lY2s",
-        "title": "DJ VIRAL BARONGAN OSHA OSHA SPECIAL KOREO TERBARU 2026 KARNAVAL DUKUH NGADILUWIH KEDIRI 2026",
-        "channel": "Nadia Carnival",
-        "date": "2026-10-12T21:19:02Z"
-      },
-      {
-        "id": "B-ZwIWm6pZA",
-        "title": "FULL ALBUM DJ SOUND HOREG VIRAL MIX 2026 - SIAPA DI HATIMU X DI RANTAI DI GELANGI | FYP",
-        "channel": "S G P",
-        "date": "2026-10-09T23:45:05Z"
-      },
-      {
-        "id": "cFx1FXy-HPc",
-        "title": "DJ JENA JENA X MUTIARA || SEPESIAL PARTY KARNAVAL VELOCITY VIRAL TIKTOK ",
-        "channel": "KENZO REVOLUTION",
-        "date": "2026-10-06T04:45:12Z"
+        "id": "aurEp67XW7c",
+        "title": "DJ BERETTA THAILAND X JENNA JENNA - CEK SOUND HOREG KARNAVAL MIDDLE NROTOK NULUP | PARTY FULL BASS",
+        "channel": "MASE REVOLUTION",
+        "date": "2026-10-16T07:15:07Z"
       }
     ],
     "Satwa & Alam": [
@@ -2659,6 +2653,12 @@
         "title": "Ekspedisi Konservasi Harimau Sumatra di Nagari Surian, Sumatra Barat",
         "channel": "Nat Geo Indonesia",
         "date": "2026-12-04T11:15:27Z"
+      },
+      {
+        "id": "r6N0kpcggyE",
+        "title": "Menyelamatkan Badak Sumatera dari Kepunahan di Way Kambas - National Geographic Indonesia",
+        "channel": "Nat Geo Indonesia",
+        "date": "2026-12-02T12:11:57Z"
       },
       {
         "id": "tVablT_MOKM",
@@ -2809,32 +2809,32 @@
         "title": "Traveling with Frequent Fliers (Full Episode) | Incredible Animal Journeys | Nat Geo Animals",
         "channel": "Nat Geo Animals",
         "date": "2025-12-06T12:02:06Z"
-      },
-      {
-        "id": "EIoVGqG9MmM",
-        "title": "The Beauty of the Untamed Americas (Full Episode) | SPECIAL | Nat Geo Animals",
-        "channel": "Nat Geo Animals",
-        "date": "2026-07-19T11:00:34Z"
       }
     ],
     "Ceramah": [
       {
-        "id": "wl8qRAIn6Xo",
-        "title": "MUBALLIGH MANTAN LDII AKHIRNYA BUKA SUARA ATAS KESESATAN DAN FATWA MUI",
-        "channel": "Media Syiar 06",
-        "date": "2027-01-01T01:29:48Z"
+        "id": "WqdpAMCk3kc",
+        "title": "LDII SESAT BAPAK INI NGAMUK-NGAMUK KE MUI.",
+        "channel": "Cahaya Hidayah",
+        "date": "2027-01-01T08:59:35Z"
       },
       {
-        "id": "HJKz3F_O_oc",
-        "title": "LDII DISOROT FATWA MUI! HRS SERUKAN FPI KAWAL SAMPAI TUNTAS!",
-        "channel": "Pecinta Habaib",
-        "date": "2026-12-31T22:00:14Z"
+        "id": "H3_jDvCUh-I",
+        "title": "Viral Rekaman Diduga Pemimpin LDII Berbicara Tak Senonoh, Jadi Sorotan dalam Forum MUI",
+        "channel": "Tribunnews",
+        "date": "2026-12-31T13:18:52Z"
       },
       {
         "id": "BqN-0W_dxHs",
         "title": "LDII Menolak SK MUI NO. 127 Tahun 2026",
         "channel": "Topeng Nasab",
         "date": "2026-12-31T11:04:01Z"
+      },
+      {
+        "id": "xZ7ZfVfT1a0",
+        "title": "HABIB RIZIEQ BUKA Suara Terkait Fatma MUI Sebut LDII Sesat",
+        "channel": "Tribun MedanTV",
+        "date": "2026-12-31T04:48:18Z"
       },
       {
         "id": "SiUd3TFrQkA",
@@ -2847,6 +2847,18 @@
         "title": "HABIB RIZIEQ BONGKAR! BIANG KEROK INDONESIA HANCUR!",
         "channel": "Pecinta Habaib",
         "date": "2026-12-30T07:01:26Z"
+      },
+      {
+        "id": "PYNB0Vf-jBc",
+        "title": "MUI Nyatakan LDII Sesat &amp; Menyimpang | Liputan 6",
+        "channel": "Liputan6",
+        "date": "2026-12-30T00:43:02Z"
+      },
+      {
+        "id": "UcUWcIAYfpo",
+        "title": "20 Tahun Dikaji, MUI Nyatakan LDII Sesat | AKIP tvOne",
+        "channel": "tvOneNews ",
+        "date": "2026-12-29T01:39:51Z"
       },
       {
         "id": "eLiGslR43P8",
@@ -2945,6 +2957,12 @@
         "date": "2026-09-07T14:19:25Z"
       },
       {
+        "id": "fUxEbMFuMy0",
+        "title": "Bangsa Arab Pernah Terkejut! Ini 3 Ulama Besar dari Indonesia|Ceramah terbaru Ustadz Abdul Somad ",
+        "channel": "Pelita Kehidupan ",
+        "date": "2026-01-24T22:00:40Z"
+      },
+      {
         "id": "45bmOPqnV74",
         "title": "CERAMAH LUCU USTADZ TILE BIKIN NGAKAK 🤣 | Jamaah Sampai Tertawa! | Terbaru 2026",
         "channel": "FIRDAUS CHANNEL",
@@ -2973,33 +2991,81 @@
         "title": "GAS POLL PEJABAT KORUP‼️DAKWAH USTADZ DASAD LATIF #ustadzdasadlatif #dakwah #gaspoll",
         "channel": "Project to Jannah",
         "date": "2026-07-20T23:00:09Z"
-      },
-      {
-        "id": "WaEkd36EbEs",
-        "title": "MILAT 100 TAHUN PONDOK MODEREN DARUSSALAM GONTOR / CERAMAH USTAD ABDUL SOMAD TERBARU",
-        "channel": "NIKITOP TV",
-        "date": "2026-06-11T21:56:06Z"
-      },
-      {
-        "id": "VPGAS3qPcNg",
-        "title": "MILAD 100 TAHUN GONTOR | CERAMAH TERBARU USTADZ DAS&#39;AD LATIF DIDEPAN PARA KIYAI",
-        "channel": "Das'ad Latif",
-        "date": "2026-06-10T11:30:17Z"
-      },
-      {
-        "id": "snJCjdxUuTY",
-        "title": "Ceramah Ustadz Das&#39;at Latif Dan Ustadz Abdul Somad Di Gontor Usut Tuntas Kasus Korupsi MBG Dan BGN",
-        "channel": "Mirizal Official",
-        "date": "2026-06-09T04:12:31Z"
-      },
-      {
-        "id": "CcE0d6yJ8X4",
-        "title": "KIRIMAN MBG || CERAMAH LUCU TERBARU USTADZAH UFTI ADENDA AULIA BIKIN NGAKAK",
-        "channel": "KANG IM SAESTU",
-        "date": "2026-05-21T10:00:17Z"
       }
     ],
     "KH Anwar Zahid": [
+      {
+        "id": "RgsnBP80SEE",
+        "title": "KH.KHOLIL YASIN jatuh Cinta",
+        "channel": "Abu Elma Channel",
+        "date": "2027-01-02T07:30:19Z"
+      },
+      {
+        "id": "ggfellfl-wY",
+        "title": "Ngerumat Wong Tua Kok Njaluk Upah? Anak Model Opo? #Shorts KH Anwar Zahid",
+        "channel": "Anugerah Mancing ",
+        "date": "2027-01-02T06:50:41Z"
+      },
+      {
+        "id": "S42qlvwE5Ew",
+        "title": "KH.KHOLIL YASIN  || apa perbedaan cewek &amp; cowok ?....",
+        "channel": "Abu Elma Channel",
+        "date": "2027-01-02T06:00:03Z"
+      },
+      {
+        "id": "0QkN7eHgb3Q",
+        "title": "🔴 KH Anwar Zahid Terbaru 2026 | Ceramah Lucu Tapi Menyentuh‼️",
+        "channel": "7 Kunci",
+        "date": "2027-01-02T05:00:11Z"
+      },
+      {
+        "id": "kPNcj0Vl50c",
+        "title": "KH.KHOLIL YASIN || betulkah perempuan kuat menahan perih ?....",
+        "channel": "Abu Elma Channel",
+        "date": "2027-01-02T04:55:41Z"
+      },
+      {
+        "id": "5XFcLEStsCg",
+        "title": "abah anza #anwarzahid #feedshorts #fyp #anwarzahidterbaru #mbg  #feedshort #feed #trans7 #lirboyo",
+        "channel": "hery organ",
+        "date": "2027-01-02T02:52:01Z"
+      },
+      {
+        "id": "BZuWoK2t9gc",
+        "title": "KH ANWAR ZAHID TERBARU 2 JANUARI 2027 // NGAJI SPESIAL LIBURAN TAHUN BARU 2027",
+        "channel": "BOCAH BOJONEGORO",
+        "date": "2027-01-02T02:30:16Z"
+      },
+      {
+        "id": "4SrzPkcnsCY",
+        "title": "🔴 KH. ANWAR ZAHID TERBARU VIRAL PALING LUCU || BONDO DUNYO MATI ORA DIGOWO || CERAMAH LUCU ",
+        "channel": "HAQI MEDIA",
+        "date": "2027-01-02T02:21:09Z"
+      },
+      {
+        "id": "Irxb8LbUFXs",
+        "title": "▶️ Detik &quot;Abah anza kepanasan di kasih kipas sejuta umat",
+        "channel": "Jalur Langit ",
+        "date": "2027-01-02T01:15:31Z"
+      },
+      {
+        "id": "JQ7CLlG-WZ0",
+        "title": "kh anwar zahid terharu dan nenek super lucu bikin ngakak jamaah #abahanzaterbaru #lucu #solawatan",
+        "channel": "TERAPI JIWA",
+        "date": "2027-01-02T00:25:22Z"
+      },
+      {
+        "id": "605Uvys2k3A",
+        "title": "🔴 KH Anwar Zahid Terbaru 2026 | Ceramah Lucu Tapi Menyentuh‼️",
+        "channel": "7 Kunci",
+        "date": "2027-01-01T23:00:07Z"
+      },
+      {
+        "id": "1jFRivEENdk",
+        "title": "kh anwar zahid terharu dan nenek yang super lucu banget #abahanzaterbaru #lucu #ceramahlucu",
+        "channel": "TERAPI JIWA",
+        "date": "2027-01-01T22:06:18Z"
+      },
       {
         "id": "eFqGqqSl7E8",
         "title": "abah anza #anwarzahid #feedshorts #fyp #anwarzahidterbaru #mbg  #feedshort #feed #trans7 #lirboyo",
@@ -3107,78 +3173,6 @@
         "title": "kh anwar zahid terharu dan nenek wali yang lucu banget #abahanzaterbaru #solawatan #lucu",
         "channel": "TERAPI JIWA",
         "date": "2027-01-01T12:09:45Z"
-      },
-      {
-        "id": "8RDX11nnuwo",
-        "title": "🟥 ANAK YATIM KALEM PINTER SHOLAWATAN #fyp #fypシ #shorts #foryou #anwarzahid #khanwarzahid",
-        "channel": "Pintu Hikmah",
-        "date": "2027-01-01T12:00:11Z"
-      },
-      {
-        "id": "-ryGaq5jBsw",
-        "title": "🔴 KH Anwar Zahid Terbaru 2026 | Ceramah Lucu Tapi Menyentuh‼️",
-        "channel": "7 Kunci",
-        "date": "2027-01-01T12:00:19Z"
-      },
-      {
-        "id": "1U_8-R7bV1k",
-        "title": "KH. Anwar Zahid Bongkar Isi Ati Jamaah, Kabeh Langsung Ngakak!",
-        "channel": "tetesan banyu",
-        "date": "2027-01-01T11:54:42Z"
-      },
-      {
-        "id": "ZS2DE8kvO6w",
-        "title": "Sholate entul&quot; jentit&quot; Gobek&quot; mencolot 🤣 ll KH ANWAR ZAHID TERBARU #anwarzahid#pengajianlucu",
-        "channel": "BUDI Chanel",
-        "date": "2027-01-01T11:32:28Z"
-      },
-      {
-        "id": "mKKU2I2ZiXY",
-        "title": "KH ANWAR ZAHID TERBARU || SPESIAL TAHUN BARU",
-        "channel": "Pena Kinanti",
-        "date": "2027-01-01T11:30:36Z"
-      },
-      {
-        "id": "PMcT94oH3Ao",
-        "title": "KH ANWAR ZAHID TERBARU 1JANUARI 2027 ‼️SPESIAL TAHUN BARU 2027",
-        "channel": "Kang Mamad Official",
-        "date": "2027-01-01T11:24:59Z"
-      },
-      {
-        "id": "Eo92sEqfelk",
-        "title": "KH ANWAR ZAHID DI BIKIN TERPUKAU !! DAFA TAMPILKAN JATILAN DI ATAS PANGGUNG | ABAH ANZA TERBARU 2027",
-        "channel": "Hikmah Kharisma",
-        "date": "2027-01-01T11:11:22Z"
-      },
-      {
-        "id": "YxYWtYwq6KQ",
-        "title": "kh anwar zahid terbaru bersama aqbil",
-        "channel": "Anak Santri Channel",
-        "date": "2027-01-01T11:00:22Z"
-      },
-      {
-        "id": "O0LbWoZQccg",
-        "title": "🔴 PENGAJIAN K H ANWAR ZAHID TERBARU 2025‼️URIP NING DUNYO OJO SEPANENG    LUCU POLL!",
-        "channel": "Jejak Nusantara",
-        "date": "2027-01-01T10:00:04Z"
-      },
-      {
-        "id": "uX-B1oVtr40",
-        "title": "🔴 KH Anwar Zahid Terbaru 2026 | Ceramah Lucu Tapi Menyentuh‼️",
-        "channel": "7 Kunci",
-        "date": "2027-01-01T10:00:22Z"
-      },
-      {
-        "id": "u9sbZ5MU-VI",
-        "title": "KH. ANWAR ZAHID TERBARU 2027! Pesan Mengejutkan Abah Anza di Tahun Baru Masehi, Wajib Dengar!",
-        "channel": "Kang Moest",
-        "date": "2027-01-01T10:00:29Z"
-      },
-      {
-        "id": "qcvjdt-2Vgw",
-        "title": "Ajaib, Kelas 5 SD Hafal 30 Juz di pengajian kh. anwar zahid",
-        "channel": "Qalbuara",
-        "date": "2027-01-01T10:00:10Z"
       }
     ],
     "KH Nur Yasin": [
@@ -3255,10 +3249,10 @@
         "date": "2026-11-11T12:10:47Z"
       },
       {
-        "id": "rnsBUXKg1Es",
-        "title": "Ceramah Lucu Poll 🤣 KH KHOLIL YASIN Terbaru 2026 Paling Lucu Nyanyi‼️(Listyo Sigit Sadap Prabowo)",
-        "channel": "Santri Madura Official",
-        "date": "2026-11-05T13:24:00Z"
+        "id": "cP4CrxJLTi8",
+        "title": "DUET SPEKTAKULER BILLADI LUCU BANGET‼️KH KHOLIL YASIN VS NYAI HJ NURLAILA TERBARU 2026 | Live Jember",
+        "channel": "Arif Tv Media",
+        "date": "2026-11-05T09:54:11Z"
       },
       {
         "id": "EsGAiw_l6HU",
@@ -3321,10 +3315,10 @@
         "date": "2026-10-07T03:08:23Z"
       },
       {
-        "id": "l_NG3f7JAF8",
-        "title": "Molotan VS Dangdutan - KH Kholil Yasin Terbaru 2026 Paling Lucu &amp; Super Seru Bikin Ngakak ",
-        "channel": "KH. KHOLIL YASIN Official",
-        "date": "2026-09-29T11:01:25Z"
+        "id": "D-rzYQMCZVk",
+        "title": "ceramah lucu kh kholil yasin terbaru #",
+        "channel": "ROZY PROJECT",
+        "date": "2026-10-02T22:59:47Z"
       },
       {
         "id": "nlD2RHHMDdA",
@@ -3339,6 +3333,18 @@
         "date": "2026-08-27T12:52:33Z"
       },
       {
+        "id": "O1uxJeAdWoU",
+        "title": "KEUTAMAAN MEMBACA SURAH YASIN DI SETIAP MALAM HARI PENGAJIAN KH. TOHA ABRORI",
+        "channel": "Masjid Jami An-Nur Junwangi",
+        "date": "2026-10-01T08:00:03Z"
+      },
+      {
+        "id": "l_NG3f7JAF8",
+        "title": "Molotan VS Dangdutan - KH Kholil Yasin Terbaru 2026 Paling Lucu &amp; Super Seru Bikin Ngakak ",
+        "channel": "KH. KHOLIL YASIN Official",
+        "date": "2026-09-29T11:01:25Z"
+      },
+      {
         "id": "og4YqYSmugo",
         "title": "CERAMAH LUCU KH. MUHAMMAD NUR YASIN || BERSAMA || AN NAHDLIYAH",
         "channel": "MS. AN NAHDLIYAH CHANNEL",
@@ -3349,18 +3355,6 @@
         "title": "TAKOG ABINIAH || KH KHOLIL YASIN TERBARU 2026 LUCU DAN FULL NYANYI",
         "channel": "KH. KHOLIL YASIN Official",
         "date": "2026-09-10T12:25:03Z"
-      },
-      {
-        "id": "12C-H2MltXE",
-        "title": "Elang Todus‼️Ceramah Paling Lucu 😂 KH KHOLIL YASIN Terbaru 2026 Lucu Full Nyanyi",
-        "channel": "AJER NGAJI CHANNEL",
-        "date": "2026-09-08T11:58:38Z"
-      },
-      {
-        "id": "wX5dp_ArOkA",
-        "title": "Erasani Tetangga‼️Ceramah Lucu Poll 🤣 KH KHOLIL YASIN Terbaru 2026 Full Nyanyi Lucu",
-        "channel": "AJER NGAJI CHANNEL",
-        "date": "2026-09-06T12:15:47Z"
       }
     ],
     "Ulama Indonesia": [
@@ -3413,10 +3407,10 @@
         "date": "2026-11-06T11:55:23Z"
       },
       {
-        "id": "vEIO0UOpeVg",
-        "title": "Pengajian Terbaru Dan Lucu KH MUSLEH ADNAN 2026 Live Bondowoso ",
-        "channel": "ZAHIR TV ",
-        "date": "2026-10-20T12:23:18Z"
+        "id": "5QxKCWrHStg",
+        "title": "SPEKTAKULER🔥KH SAID AQIL SIROJ KH IMADUDDIN UTSMAN AL-BANTANI PENGAJIAN AKBAR DI INDRAMAYU",
+        "channel": "Sajadah Ulama",
+        "date": "2026-10-23T08:42:49Z"
       },
       {
         "id": "hLvME1AAAhk",
@@ -3473,6 +3467,12 @@
         "date": "2026-08-21T11:05:05Z"
       },
       {
+        "id": "Rmm3UFchXus",
+        "title": "Pengajian Lucu Ngapak II Ustadzah Mumpuni Handayayekti II Juara Aksi Indosiar",
+        "channel": "DAKWAH & SHOLAWAT ",
+        "date": "2026-08-15T03:24:00Z"
+      },
+      {
         "id": "6U22MvcCmmA",
         "title": "🔴LIVE PENGAJIAN LUCU Hj. KHARISMA TERBARU 14 AGUSTUS 2026 DI TAROKAN KEDIRI || SPESIAL KEMERDEKAAN ¹",
         "channel": "🔴FATHONI TV",
@@ -3489,18 +3489,6 @@
         "title": "GUS IQDAM TERBARU - KAGET SOSOK BUNG KARNO MUNCUL DI PENGAJIAN",
         "channel": "SANTRI PUSAT",
         "date": "2026-08-12T22:02:27Z"
-      },
-      {
-        "id": "oCeE6J_nd-8",
-        "title": "🔴LIVE PENGAJIAN LUCU ‼️ KH.TUGIONO BASHORI TERBARU 6 AGUSTU 2026 || JAGO PARIKAN ",
-        "channel": "Bocah Ngaji",
-        "date": "2026-08-06T13:00:06Z"
-      },
-      {
-        "id": "KLBeQpbYnF4",
-        "title": "Ceramah Ustadz Abdul Somad Terbaru 2026 Terkait Isu Penggulingan Presiden Korup Indonesia",
-        "channel": "Mirizal Official",
-        "date": "2026-08-05T07:02:44Z"
       },
       {
         "id": "J5Mmna_epYo",
@@ -3543,14 +3531,152 @@
         "title": "CERAMAH LUCU PENGAJIAN LUCU TERBARU 2025 KH SAIFUDIN AL ASEP DARI WONOSOBO LIVE RIMPAK SAPURAN",
         "channel": "Rosadi kedu",
         "date": "2025-10-24T12:00:06Z"
+      },
+      {
+        "id": "DL8PgWxSImw",
+        "title": "🔴 HJ. KHARISMA YOGI NOVIANA TERBARU ‼️ NYELATU BOJO | PENGAJIAN LUCU 2025",
+        "channel": "PRAS MEDIA",
+        "date": "2025-10-17T12:53:41Z"
       }
     ],
     "Salawat": [
       {
-        "id": "EROQcrrwfc4",
-        "title": "SHOLAWAT PERANGSANG KECERDASAN BAYI PALING DAHSYAT 2027 | AMPUH MUSTAJAB VIRAL TERBARU BAYI CERDAS",
+        "id": "bxf1p2y8evo",
+        "title": "SHOLAWAT NABI TERBARU VERDI DANGDUT KLASIK",
+        "channel": "Niken campursari koplo",
+        "date": "2027-01-02T05:31:44Z"
+      },
+      {
+        "id": "0-NRH8XxZiE",
+        "title": "Aisyah Istri Rasulullah | Lirik Sholawat #shorts",
+        "channel": "Assyifa Group ",
+        "date": "2027-01-02T05:30:22Z"
+      },
+      {
+        "id": "YjhojHenKgE",
+        "title": "sholawat merdu gambus #shortsfeed  #sholawat #sholawatnabi #sholawatjibril #sholawatterbaru #viral",
+        "channel": "pahala music channel ",
+        "date": "2027-01-02T05:00:00Z"
+      },
+      {
+        "id": "rjJcMQYPorE",
+        "title": "DJ Sholawat Remix Terbaru 2027 🔥 Spesial Full Bass, Irama Merdu Penyejuk Hati!",
+        "channel": "Keisha Khanza",
+        "date": "2027-01-02T05:00:10Z"
+      },
+      {
+        "id": "2tFmcItCKvE",
+        "title": "YA ROBBI BARIK #shortsfeed #sholawat #sholawatnabi #sholawatmerdu #sholawatterbaru #trending",
+        "channel": "Lips' Music",
+        "date": "2027-01-02T04:44:27Z"
+      },
+      {
+        "id": "De4XGGKJ4yI",
+        "title": "DJ SHOLAWAT KASIDAH GAMBUS MODERN ARABIC MELODY TERBARU 2027 | 10 Lagu Religi Penyejuk Hati",
+        "channel": "Azahra Musicall Studio",
+        "date": "2027-01-02T04:13:53Z"
+      },
+      {
+        "id": "wMHXPYOMmnE",
+        "title": "SHOLAWAT VIRAL TERBARU 2026 | SHOLAWAT NABI PENARIK REJEKI | Sholawat Jibril, Sholawat Burda, Nariya",
         "channel": "RAFARA ENTERTAINMENT",
-        "date": "2027-01-01T16:30:25Z"
+        "date": "2027-01-02T03:02:26Z"
+      },
+      {
+        "id": "iZ7HVOqujIk",
+        "title": "LAGU RELIGI ISLAMI TERBARU 2027 | SHOLAWAT TERBARU 2027 – Musik Santri Metal Family (Full Album)",
+        "channel": "Sobat Online",
+        "date": "2027-01-02T02:53:33Z"
+      },
+      {
+        "id": "ow6GSFfsKAk",
+        "title": "SHOLAWAT BUAT IBU HAMIL TERBARU 2026 | SHOLAWAT BUAT IBU HAMIL PALING DAHSYAT 2026",
+        "channel": "RAFARA ENTERTAINMENT",
+        "date": "2027-01-02T02:31:10Z"
+      },
+      {
+        "id": "JgAhhiptoKA",
+        "title": "Assholatu &#39;alannabi - Nissa Sabyan Full Album Sholawat Terbaru 2026 | Sholawat Nabi Merdu 2026",
+        "channel": "maafkalau owji",
+        "date": "2027-01-02T01:00:22Z"
+      },
+      {
+        "id": "nzwI4ifiRhU",
+        "title": "SHOLAWAT GAMBUS QASIDAH MODERN TERBARU 2027 | Lantunan Sholawat Nabi Merdu Menyejukkan Hati",
+        "channel": "CIPINANG CHANEL",
+        "date": "2027-01-02T00:00:08Z"
+      },
+      {
+        "id": "inNsjiTJdlM",
+        "title": "Sholawat Nabi Merdu Penghantar Rezeki &amp; Penolak Bala ‼️ Sholawat Nabi Merdu Penyejuk Hati dan Jiwa",
+        "channel": "SHOLAWATAN BERSAMA ",
+        "date": "2027-01-02T00:00:21Z"
+      },
+      {
+        "id": "HmCkXoCLsIE",
+        "title": "Sholawat Rajab Terbaru 2027 💚 Penyejuk Hati untuk Menyambut Bulan Ramadhan",
+        "channel": "NURQAWIYA NADA",
+        "date": "2027-01-01T23:00:25Z"
+      },
+      {
+        "id": "gCxsdMV-CJM",
+        "title": "Tenangkan hati, nikmati alam, hayati makna sholawat. #sholawatakustik #sholawatterbaru",
+        "channel": "Sholawat Penyejuk Hati",
+        "date": "2027-01-01T22:12:48Z"
+      },
+      {
+        "id": "SHQ6UALa6gY",
+        "title": "LAGU RELIGI ISLAMI TERBAIK 2026 LAGU TERBARU 2027 - SHOLAWAT YA IMAMARUSLI #shorts #musik",
+        "channel": "SingsASongs",
+        "date": "2027-01-01T22:00:21Z"
+      },
+      {
+        "id": "sa6NeN4uvQY",
+        "title": "Sholawat Terbaru Bulan RAJAB",
+        "channel": "INFO ASYIF",
+        "date": "2027-01-01T22:00:22Z"
+      },
+      {
+        "id": "L9euxsb3yts",
+        "title": "SHOLAWAT ORCHESTRA ROCK IBA&#39;AD PALING SYAHDU 2027 #sholawat #orchestra #rock #sholawatmerdu #ibaad",
+        "channel": "EotLenteraQolbu",
+        "date": "2027-01-01T22:00:34Z"
+      },
+      {
+        "id": "IQeiPg2a5GQ",
+        "title": "SHOLAWAT JIBRIL PEMBUKA PINTU REZEKI ASTAGHFIRULLAH PALING DAHSYAT | SHOLAWAT NABI MERDU TERBARU",
+        "channel": "Novi Entertains",
+        "date": "2027-01-01T21:59:13Z"
+      },
+      {
+        "id": "BaF5H55l7lk",
+        "title": "SHOLAWAT JIBRIL PEMBUKA PINTU REZEKI Astaghfirullah PALING DAHSYAT | SHOLAWAT NABI MERDU TERBARU 🤲",
+        "channel": "SYIFA QOLBU",
+        "date": "2027-01-01T21:30:25Z"
+      },
+      {
+        "id": "HPz6KUWVlWM",
+        "title": "SHOLAWAT JIBRIL WASILAH PINTU REZEKI Astaghfirullah PALING MUSTAJAB | SHOLAWAT NABI MERDU TERBARU 🤲",
+        "channel": "NURUL MAHABBAH",
+        "date": "2027-01-01T21:30:15Z"
+      },
+      {
+        "id": "ltHZXUxoP70",
+        "title": "PALING POPULER🔥SHOLAWAT DI AWAL TAHUN, SHOLAWAT NABI TERBARU 2027 - DOA PENARIK REZEKI PALING AMPUH",
+        "channel": "Lentera Sholawat",
+        "date": "2027-01-01T20:15:08Z"
+      },
+      {
+        "id": "xJmqP_tlej4",
+        "title": "SHOLAWAT MERDU PENYEJUK HATI PILIHAN TERBARU | FULL ALBUM 2026 | Sholawat Nabi Jibril Astaghfirullah",
+        "channel": "SHOLAWAT MERDU OFFICIAL",
+        "date": "2027-01-01T20:00:16Z"
+      },
+      {
+        "id": "UCIBtqgCLo8",
+        "title": "SHOLAWAT NABI PENARIK REZEKI PALING DAHSYAT, Sholawat Nabi, SHOLAWAT JIBRIL, Sholawat Terbaru",
+        "channel": "Rayshaka Entertainment",
+        "date": "2027-01-01T16:45:37Z"
       },
       {
         "id": "i9yc0NM853A",
@@ -3577,12 +3703,6 @@
         "date": "2027-01-01T14:00:33Z"
       },
       {
-        "id": "tssrzXB8ywo",
-        "title": "AZ ZAHIR FULL SHOLAWAT TERBARU 2027 - HABIB ALI ZAINAL ABIDIN ASSEGAF ",
-        "channel": "SAmedia Sholawat ",
-        "date": "2027-01-01T13:57:35Z"
-      },
-      {
         "id": "2Hi4PlHT_EE",
         "title": "SHOLAWAT JIBRIL PEMBUKA PINTU REZEKI, Astaghfirullah SHOLAWAT NABI MERDU TERBARU 2027 🤲",
         "channel": "Arsyila Entertainment",
@@ -3599,135 +3719,39 @@
         "title": "Sholawat Awal Tahun Dikeheningan #SholawatNabi #SholawatMerdu #SholawatPenyejukHati #TahunBaru2027",
         "channel": "Eot Creative Musik",
         "date": "2027-01-01T13:00:20Z"
-      },
-      {
-        "id": "6k8CYxQ-gnk",
-        "title": "sholawat terbaru 2027 #majelisnurillah #liriksholawatbusyro #sholawat #music #rutinansholawatan",
-        "channel": "Majelis Nurillah",
-        "date": "2027-01-01T12:40:28Z"
-      },
-      {
-        "id": "VbA5RmbvQCg",
-        "title": "SHOLAWAT VIRAL TERBARU 2027 YANG PALING BANYAK DIPUTAR |SHOLAWAT NABI PENARIK REZEKI, JIBRIl, NARIYA",
-        "channel": "RAFARA ENTERTAINMENT",
-        "date": "2027-01-01T12:03:43Z"
-      },
-      {
-        "id": "m4_Y9LOLU8w",
-        "title": "DJ SHOLAWAT FULL BASS - MADAIHUNAA 🔥 Terbaru 2027, Bass Nendang #sholawat #shorts",
-        "channel": "Dj Sholawat Full Bass",
-        "date": "2027-01-01T12:00:28Z"
-      },
-      {
-        "id": "3TlV2GHUQqg",
-        "title": "nada sholawat yang sangat merdu #shortsfeed #sholawat #sholawatterbaru #sholawatviral #sholawatan",
-        "channel": "pahala music channel ",
-        "date": "2027-01-01T12:00:35Z"
-      },
-      {
-        "id": "jb6LvhxNVfo",
-        "title": "RINDU MADINAH || SHOLAWAT CEKSOUND ADEM TRAP HADROH KOPLO TERBARU DJ",
-        "channel": "ngabret21",
-        "date": "2027-01-01T10:17:59Z"
-      },
-      {
-        "id": "wlB3laLT4MA",
-        "title": "SHOLAWAT NABI PENARIK REZEKI PALING DAHSYAT, Sholawat Jibril, SHOLAWAT NABI, Sholawat Terbaru",
-        "channel": "Cielpi Entertainment",
-        "date": "2027-01-01T09:34:47Z"
-      },
-      {
-        "id": "Za3q5esWNpY",
-        "title": "SHOLAWAT PAGI PENGANTAR REZEKI TERBARU 2027 | SHOLAWAT PAGI PENGANTAR REZEKI PALING DAHSYAT 2027",
-        "channel": "RAFARA ENTERTAINMENT",
-        "date": "2027-01-01T09:31:34Z"
-      },
-      {
-        "id": "E1biJRrXRFY",
-        "title": "​Baca Sholawat Jibril Ini Sebelum Memulai Aktivitas! #sholawatjibril #sholawatsedih #penarikrezeki",
-        "channel": "Sholawat Jibril",
-        "date": "2027-01-01T09:00:39Z"
-      },
-      {
-        "id": "Xbab-KPN8bw",
-        "title": "Sholawat Terbaru DUDU ROJO Versi Sholawat Virall TikTok 2027",
-        "channel": "KANGJOU",
-        "date": "2027-01-01T08:50:55Z"
-      },
-      {
-        "id": "B9wqRUqeZXo",
-        "title": "DANGDUT SHOLAWAT MERDU PENYEJUK HATI ♥️ ALBUM TERPOPULER VERSI TERBARU AUDIO PALING JERNIH ",
-        "channel": "Ananda Prabu ",
-        "date": "2027-01-01T05:44:09Z"
-      },
-      {
-        "id": "z6IWu2VTaKU",
-        "title": "Doa Bulan Rajab | Lirik Sholawat #shorts",
-        "channel": "Assyifa Group ",
-        "date": "2027-01-01T05:30:23Z"
-      },
-      {
-        "id": "H_4OIPMRKAs",
-        "title": "INI DIA SHOLAWAT TERBARU VERSI JAWA TIMURAN BOS MANTAP ",
-        "channel": "Dm kreator",
-        "date": "2027-01-01T05:28:03Z"
-      },
-      {
-        "id": "I5Gm4AAcpkI",
-        "title": "Sholawat Babur Rohmah Al-Musthofawiyyah @Assaroj11",
-        "channel": "Isrofil Lovers",
-        "date": "2027-01-01T05:11:13Z"
-      },
-      {
-        "id": "RCcXjerhMug",
-        "title": "#sholawat #sholawatnabi #sholawatmerdu #sholawatterbaru #sholawatviral #sholawatan",
-        "channel": "Furi Rahayu",
-        "date": "2027-01-01T05:03:34Z"
-      },
-      {
-        "id": "jMxNI9qR7M8",
-        "title": "SHOLAWAT VIRAL TERBARU 2026 | SHOLAWAT NABI PENARIK REJEKI | Sholawat Jibril, Sholawat Burda, Nariya",
-        "channel": "RAFARA ENTERTAINMENT",
-        "date": "2027-01-01T03:02:56Z"
-      },
-      {
-        "id": "CktftYXD6Rk",
-        "title": "Assholatu &#39;alannabi - Nissa Sabyan Full Album Sholawat Terbaru 2026 | Sholawat Nabi Merdu 2026",
-        "channel": "Jagonya Premium",
-        "date": "2027-01-01T02:00:22Z"
-      },
-      {
-        "id": "zOmC-9HLja4",
-        "title": "Bocil-bocil belajar Mahallul Qiyam #foryou #pecintasholawat #sholawat #hadroh #sholawatterbaru",
-        "channel": "Seni Religi ",
-        "date": "2027-01-01T02:35:27Z"
-      },
-      {
-        "id": "UNCfWkRVZkU",
-        "title": "SHOLAWAT BUAT IBU HAMIL TERBARU 2026 | SHOLAWAT BUAT IBU HAMIL PALING DAHSYAT 2026",
-        "channel": "RAFARA ENTERTAINMENT",
-        "date": "2027-01-01T02:31:21Z"
-      },
-      {
-        "id": "356QMYG3wus",
-        "title": "Sholawat Akhir Tahun Assuhubada #SholawatNabi #SholawatMerdu #SholawatPenyejukHati #TahunBaru2027",
-        "channel": "Eot Creative Musik",
-        "date": "2027-01-01T01:45:05Z"
-      },
-      {
-        "id": "SjDVBfe2A3o",
-        "title": "DJ SHOLAWAT THOHIRUL QOLBI FULL BASS HOREG NROTOK NULUP",
-        "channel": "Dj Sholawat",
-        "date": "2027-01-01T01:15:18Z"
-      },
-      {
-        "id": "GW2HMpQz_j0",
-        "title": "Sholawat Awal Tahun Asyghil #SholawatNabi #SholawatMerdu #SholawatPenyejukHati #TahunBaru2027",
-        "channel": "Eot Instrumental",
-        "date": "2027-01-01T01:15:31Z"
       }
     ],
     "Habib Syech": [
+      {
+        "id": "40k8-XSOHHw",
+        "title": "Full Album Terbaru 2027 Sholawat Habib Syech Bin Abdul Qodir Assegaf",
+        "channel": "Javatify",
+        "date": "2027-01-02T02:32:31Z"
+      },
+      {
+        "id": "9rVqhxqfcZE",
+        "title": "habib pingn nikah sama anak habib syech/habib ali zainal abidin bibib lancek aing nu tampan dewekk",
+        "channel": "Abidin",
+        "date": "2027-01-01T23:12:33Z"
+      },
+      {
+        "id": "aTupQf97Mg4",
+        "title": "Ya Imamarrusli 4 #habibsyech #syechermania #sholawat",
+        "channel": "SANTRI NUSANTARA_0011",
+        "date": "2027-01-01T22:30:03Z"
+      },
+      {
+        "id": "sa4XhRDb3XQ",
+        "title": "Sholawat penenang hati ‼️ Sholawat terpopuler ‼️ Sholawat Habib Syech",
+        "channel": "Zen dawa",
+        "date": "2027-01-01T22:00:30Z"
+      },
+      {
+        "id": "z1syU4G_zkA",
+        "title": "Sholawat Habib Syech Bin Abdul Qodir Assegaf Terbaru | Paling Merdu &amp; Menyejukkan Hati",
+        "channel": "Achmad Ardiansyah",
+        "date": "2027-01-01T21:01:01Z"
+      },
       {
         "id": "Xh4imubK54Q",
         "title": "Sholawat bersama Habib Syech #sholawat #sholawatnabi #habibsyech",
@@ -3745,12 +3769,6 @@
         "title": "Ya Imamarrusli 3 #habibsyech #syechermania #sholawat",
         "channel": "SANTRI NUSANTARA_0011",
         "date": "2027-01-01T12:30:01Z"
-      },
-      {
-        "id": "_l_RIYm1T8Q",
-        "title": "SYAIR TERBARU MAJELIS GANDRUNG NABI ‼️ &quot; ISO AKU KUDU ISO HABIB SYECH ASSEGAF&quot;",
-        "channel": "RAFA EKA ALVARO  🇮🇩",
-        "date": "2027-01-01T12:26:59Z"
       },
       {
         "id": "AgiDKeVkZT0",
@@ -3807,6 +3825,12 @@
         "date": "2026-12-31T12:00:10Z"
       },
       {
+        "id": "eRmfOewfmYI",
+        "title": "THOLAMMA &amp; HABIBI YA RASULALLAH – GUS WAHID | AHBABUL MUSTHOFA | HABIB SYECH BIN ABDUL QODIR ASSEGAF",
+        "channel": "M. Asrofil Anam",
+        "date": "2026-12-31T12:00:37Z"
+      },
+      {
         "id": "H_wCZjXjmeY",
         "title": "Selangor Bersholawat bersama habib syech di Dataran Kemerdekaan Shah Alam #selangor #malaysia",
         "channel": "Masjid Baiturrohim Banjarkemantren",
@@ -3843,6 +3867,18 @@
         "date": "2026-12-31T05:49:40Z"
       },
       {
+        "id": "rqhTv_5AuYY",
+        "title": "Live Pembacaan Ratib Alattas, Majlis Ahbaabul Musthofa Bersama Habib Syech Bin Abdul Qadir Asseggaf",
+        "channel": "Habib Syech Bin Abdul Qadir Assegaf",
+        "date": "2026-12-30T15:13:04Z"
+      },
+      {
+        "id": "N49kF5jTU4Y",
+        "title": "ISO AKU KUDU ISO!! KOSIDAH TERBARU HABIB SYECH",
+        "channel": "Davinproduction Official",
+        "date": "2026-12-30T06:39:57Z"
+      },
+      {
         "id": "Xhfg016pqCQ",
         "title": "KOLEKSI SHOLAWAT TERBAIK HABIB SYECH BIN ABDUL QODIR ASSEGAF ❤️ 17 SHOLAWAT MERDU PENYEJUK HATI",
         "channel": "Ngalah Barokah",
@@ -3855,58 +3891,16 @@
         "date": "2026-12-30T23:56:45Z"
       },
       {
-        "id": "rqhTv_5AuYY",
-        "title": "Live Pembacaan Ratib Alattas, Majlis Ahbaabul Musthofa Bersama Habib Syech Bin Abdul Qadir Asseggaf",
-        "channel": "Habib Syech Bin Abdul Qadir Assegaf",
-        "date": "2026-12-30T15:13:04Z"
-      },
-      {
         "id": "6dy22hZ3IDU",
         "title": "Habib Syech &amp; Ust. Dausat",
         "channel": "SYEKHERMANIA MAGELANG",
         "date": "2026-12-30T13:16:25Z"
       },
       {
-        "id": "_zVyUmo9Odg",
-        "title": "DAVIN PRODUCTION II TOUR SHOLAWAT NDEREK HABIB SYECH",
-        "channel": "Davinproduction Official",
-        "date": "2026-12-30T12:05:16Z"
-      },
-      {
-        "id": "N49kF5jTU4Y",
-        "title": "ISO AKU KUDU ISO!! KOSIDAH TERBARU HABIB SYECH",
-        "channel": "Davinproduction Official",
-        "date": "2026-12-30T06:39:57Z"
-      },
-      {
-        "id": "qY4XtTFqj-Y",
-        "title": "TABLIGH AKBAR FULL SHOLAWAT HABIB SYECH BIN ABDUL QADIR ASSEGAF | MERDU &amp; MENYENTUH HATI",
+        "id": "CV2dYp9cLPs",
+        "title": "TABLIGH AKBAR FULL SHOLAWAT HABIB SYECH BIN ABDUL QADIR ASSEGAF | MERDU &amp; MENYEJUKKAN HATI",
         "channel": "Ahmad official",
-        "date": "2026-12-29T10:03:28Z"
-      },
-      {
-        "id": "pVPBEyQFtLk",
-        "title": "4 JAM NONSTOP! Sholawat Habib Syech Bin Abdul Qodir Assegaf — Kumpulan Sholawat Terbaik &amp; Populer",
-        "channel": "Achmad Ardiansyah",
-        "date": "2026-12-28T04:55:32Z"
-      },
-      {
-        "id": "rzuvYP9yxKg",
-        "title": "The best sholawat habib syech @BANGSAIN02 ",
-        "channel": "Lantunan hati",
-        "date": "2026-12-30T12:06:08Z"
-      },
-      {
-        "id": "yd2Hgbc-6hA",
-        "title": "ALANGKAH INDAHNYA – HABIB SYECH BIN ABDUL QODIR ASSEGAF | AHBAABUL MUSTHOFA",
-        "channel": "NADA SURGAWI",
-        "date": "2026-12-30T12:00:04Z"
-      },
-      {
-        "id": "LXkTRduudMo",
-        "title": "NURUL MUSTHOFA – AHBABUL MUSTHOFA SOLO | PRA ACARA HABIB SYECH BIN ABDUL QODIR ASSEGAF",
-        "channel": "M. Asrofil Anam",
-        "date": "2026-12-30T12:00:32Z"
+        "date": "2026-12-30T09:03:54Z"
       }
     ],
     "Al-Zahir": [
@@ -3923,10 +3917,10 @@
         "date": "2026-12-30T16:26:55Z"
       },
       {
-        "id": "Ix6w8ZcQHqQ",
-        "title": "SHOLAWAT TERBARU AZZAHIR &quot;MAULIDUL HADI SYAKUR - AL HIJROTU&quot; SANGAT MERDU ENAK DIDENGAR",
-        "channel": "zahirmania lombok",
-        "date": "2026-12-26T09:00:23Z"
+        "id": "qw2e2-FpAHg",
+        "title": "Suluk Ya Hujrotan Az Zahir Terbaru 🥹 Lirik &amp; Artinya Bikin Nangis #shorts",
+        "channel": "DEMEN SHOLAWAT",
+        "date": "2026-12-27T11:30:03Z"
       },
       {
         "id": "VRN1G6tGRJQ",
@@ -4031,22 +4025,28 @@
         "date": "2026-12-06T04:37:41Z"
       },
       {
-        "id": "19_cPtLpnYg",
-        "title": "MERDU BANGET! 😭 SYAIR GEMURUH SUARA VERSI MAJELIS AZZAHIR TERBARU 2026",
-        "channel": "zahirmania lombok",
-        "date": "2026-11-28T09:00:08Z"
-      },
-      {
         "id": "tcMXV485iOo",
         "title": "HEBOH! ❤️ Full Sholawat Az-Zahir Terbaru 2026 | Habib Bidin Assegaf | Live Az-Zahir | 1 Jam Nonstop",
         "channel": "Oketop Sholawat",
         "date": "2026-11-23T21:40:32Z"
       },
       {
+        "id": "vpHohAwvnEk",
+        "title": "FULL ALBUM SHOLAWAT AZ ZAHIR TERBARU 2026 | MERDU BANGET",
+        "channel": "JVS KAMERA",
+        "date": "2026-11-23T03:59:04Z"
+      },
+      {
         "id": "rieBpY_vODk",
         "title": "Az Zahir Full Sholawat Terbaru 2026 ❤️ PALING ENAK DIDENGAR! | Habib Bidin Assegaf | 1,5 Jam Nonstop",
         "channel": "Oketop Sholawat",
         "date": "2026-11-21T23:00:09Z"
+      },
+      {
+        "id": "H0-yQkaZCBg",
+        "title": "21 Sholawat Terbaik Majelis Az-Zahir Bersama Habib Zainal Abidin | Full Album",
+        "channel": "Jejak Mengagumkan",
+        "date": "2026-11-21T12:00:23Z"
       },
       {
         "id": "C41G4EjEdwo",
@@ -4083,18 +4083,18 @@
         "title": "FULL SHOLAWAT AZZAHIR TERBARU 2026 | ENAK DIDENGAR | 1 JAM NONSTOP HABIB BIDIN ASSEGAF",
         "channel": "Ki Godeg Muda",
         "date": "2026-11-09T17:26:52Z"
-      },
-      {
-        "id": "Z2oZ8DA_LSs",
-        "title": "TERBARU! Duet Sholawat Habib Abdullah bin Ali Al Athos &amp; Habib Ali Zainal Abidin | Majelis Az Zahir",
-        "channel": "SYIARKAN SYAIR",
-        "date": "2026-11-08T17:18:44Z"
       }
     ],
     "Habib Zainal Abidin": [
       {
+        "id": "hbFtArT1OFQ",
+        "title": "FULL ALBUM SHOLAWAT TERBARU | HABIB BIDIN feat MAJELIS AZZAHIR - BANI MALIK BERSHOLAWAT 2026",
+        "channel": "LENSHO Entertainment",
+        "date": "2027-01-02T00:00:04Z"
+      },
+      {
         "id": "tssrzXB8ywo",
-        "title": "AZ ZAHIR FULL SHOLAWAT TERBARU 2027 - HABIB ALI ZAINAL ABIDIN ASSEGAF ",
+        "title": "DOA RAJAB | MAJELIS AZ ZAHIR FULL SHOLAWAT TERBARU 2027 - HABIB ALI ZAINAL ABIDIN ASSEGAF ",
         "channel": "SAmedia Sholawat ",
         "date": "2027-01-01T13:57:35Z"
       },
@@ -4165,6 +4165,18 @@
         "date": "2026-12-28T22:06:08Z"
       },
       {
+        "id": "VtwC4E8oRQw",
+        "title": "Kedatangan Habib Ali Zainal Abidin Al-Hamid di kediaman Raden KH. Muhammad Rofi&#39;i Baidhowi",
+        "channel": "Banyuanyar Official",
+        "date": "2026-12-27T15:25:31Z"
+      },
+      {
+        "id": "5U6Iar748Q0",
+        "title": "sholawat Assholatu alan Nabi - Habib Ali Zainal Abidin Asegaf (az-zahir) #azzahir #sholawat",
+        "channel": "hajar ari official",
+        "date": "2026-12-27T06:20:29Z"
+      },
+      {
         "id": "DEr483QJKSc",
         "title": "TGB bersama Habib Zainal Abidin Al-Jufri #kajianislam #tgb",
         "channel": "Aby Nadhira",
@@ -4195,22 +4207,10 @@
         "date": "2026-12-24T13:15:11Z"
       },
       {
-        "id": "Vqd_sLA06Aw",
-        "title": "KLATEN BERSHOLAWAT || HABIB ALI ZAINAL ABIDIN ft MAJELIS AZZAHIR",
-        "channel": "Jejak Mengagumkan",
-        "date": "2026-12-24T12:00:00Z"
-      },
-      {
         "id": "GmpZgRPYjF8",
         "title": "Cerita Romantis &amp; Inspiratif Pernikahan Habib Zainal yang Mengharukan! Cak Nun #podcast #tasawuff",
         "channel": "Alam Syahadah",
         "date": "2026-12-24T05:00:12Z"
-      },
-      {
-        "id": "nyQexfZWsWo",
-        "title": "MAJELIS RAWON BERSHOLAWAT || HABIB ALI ZAINAL ABIDIN ft MAJELIS AZZAHIR",
-        "channel": "Jejak Mengagumkan",
-        "date": "2026-12-23T12:00:27Z"
       },
       {
         "id": "hqplDIfzaOU",
@@ -4265,12 +4265,6 @@
         "title": "sholawat doa bulan rajab - habib ali zainal abidin asegaf (azzahir) #azzahir #doabulanrajab",
         "channel": "hajar ari official",
         "date": "2026-12-17T06:36:46Z"
-      },
-      {
-        "id": "a0ol89Wd2QE",
-        "title": "FULL ALBUM MARA BERSHOLAWAT | HABIB ALI ZAINAL ABIDIN ft MAJELIS AZZAHIR - TERBARU 2026",
-        "channel": "NGOPI CHANNEL",
-        "date": "2026-12-16T22:00:17Z"
       }
     ]
   }
